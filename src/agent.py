@@ -1,4 +1,5 @@
 import logging
+import os
 import textwrap
 
 from dotenv import load_dotenv
@@ -12,11 +13,20 @@ from livekit.agents import (
     inference,
     room_io,
 )
-from livekit.plugins import ai_coustics
+from livekit.plugins import ai_coustics, openai
+
+from bailian import BailianSTT, BailianTTS
 
 logger = logging.getLogger("agent")
 
 load_dotenv(".env.local")
+
+
+def required_env(name: str) -> str:
+    value = os.getenv(name)
+    if not value:
+        raise RuntimeError(f"Missing required environment variable: {name}")
+    return value
 
 
 class Assistant(Agent):
@@ -24,15 +34,11 @@ class Assistant(Agent):
         super().__init__(
             # A Large Language Model (LLM) is your agent's brain, processing user input and generating a response
             # See all available models at https://docs.livekit.io/agents/models/llm/
-            llm=inference.LLM(model="google/gemma-4-31b-it"),
-            # To use a realtime model instead of a voice pipeline, replace the LLM
-            # with a RealtimeModel and remove the STT/TTS from the AgentSession
-            # (Note: This is for the OpenAI Realtime API. For other providers, see https://docs.livekit.io/agents/models/realtime/)
-            # 1. Install livekit-agents[openai]
-            # 2. Set OPENAI_API_KEY in .env.local
-            # 3. Add `from livekit.plugins import openai` to the top of this file
-            # 4. Replace the llm argument with:
-            #     llm=openai.realtime.RealtimeModel(voice="marin")
+            llm=openai.LLM(
+                model=os.getenv("BAILIAN_LLM_MODEL", "qwen-plus"),
+                api_key=required_env("DASHSCOPE_API_KEY"),
+                base_url=required_env("DASHSCOPE_BASE_URL"),
+            ),
             instructions=textwrap.dedent(
                 """\
                 You are a friendly, reliable voice assistant that answers questions, explains topics, and completes tasks with available tools.
@@ -99,16 +105,30 @@ async def my_agent(ctx: JobContext):
         "room": ctx.room.name,
     }
 
-    # Set up a voice AI pipeline using OpenAI, Cartesia, Deepgram, and the LiveKit turn detector
+    dashscope_api_key = required_env("DASHSCOPE_API_KEY")
+
+    # Bailian pipeline: local Silero VAD -> Qwen ASR -> Qwen LLM -> CosyVoice TTS.
     session = AgentSession(
         # Speech-to-text (STT) is your agent's ears, turning the user's speech into text that the LLM can understand
         # See all available models at https://docs.livekit.io/agents/models/stt/
-        stt=inference.STT(model="deepgram/nova-3", language="multi"),
+        stt=BailianSTT(
+            api_key=dashscope_api_key,
+            model=os.getenv(
+                "BAILIAN_ASR_MODEL",
+                "qwen3-asr-flash-realtime",
+            ),
+            base_url=required_env("DASHSCOPE_REALTIME_URL"),
+            language=os.getenv("BAILIAN_ASR_LANGUAGE", "zh"),
+        ),
         # Text-to-speech (TTS) is your agent's voice, turning the LLM's text into speech that the user can hear
         # See all available models as well as voice selections at https://docs.livekit.io/agents/models/tts/
-        tts=inference.TTS(
-            model="cartesia/sonic-3", voice="9626c31c-bec5-4cca-baa8-f8ba9e84c8bc"
+        tts=BailianTTS(
+            api_key=dashscope_api_key,
+            model=os.getenv("BAILIAN_TTS_MODEL", "cosyvoice-v3-flash"),
+            voice=os.getenv("BAILIAN_TTS_VOICE", "longanyang"),
+            base_url=required_env("DASHSCOPE_WEBSOCKET_URL"),
         ),
+        vad=inference.VAD(model="silero"),
         # The LiveKit turn detector determines when the user is done speaking and the agent should respond.
         # TurnDetector is an end-of-turn model that listens to the user's audio directly, combining
         # semantic understanding with acoustic cues (intonation, pitch, rhythm) for state-of-the-art accuracy.
