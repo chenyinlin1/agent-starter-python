@@ -1,0 +1,442 @@
+   Building agent-starter-python @ file:///root/autodl-tmp/CODE/agent-starter-python
+      Built agent-starter-python @ file:///root/autodl-tmp/CODE/agent-starter-python
+Uninstalled 1 package in 0.87ms
+warning: Failed to hardlink files; falling back to full copy. This may lead to degraded performance.
+         If the cache and target directories are on different filesystems, hardlinking may not be supported.
+         If this is intentional, set `export UV_LINK_MODE=copy` or use `--link-mode=copy` to suppress this warning.
+Installed 1 package in 6ms
+{"message": "starting worker", "level": "INFO", "name": "livekit.agents", "version": "1.6.5", "rtc-version": "1.1.13", "timestamp": "2026-07-14T11:53:47.381510+00:00"}
+{"message": "plugin registered", "level": "INFO", "name": "livekit.agents", "plugin": "livekit.plugins.ai_coustics", "version": "0.3.0", "timestamp": "2026-07-14T11:53:47.381652+00:00"}
+{"message": "plugin registered", "level": "INFO", "name": "livekit.agents", "plugin": "livekit.plugins.openai", "version": "1.6.5", "timestamp": "2026-07-14T11:53:47.381719+00:00"}
+{"message": "preloading plugins", "level": "INFO", "name": "livekit.agents", "packages": ["livekit.plugins.ai_coustics", "livekit.plugins.openai", "av", "livekit.agents.inference._warmup"], "timestamp": "2026-07-14T11:53:47.381769+00:00"}
+{"message": "HTTP server listening on :8081", "level": "INFO", "name": "livekit.agents", "timestamp": "2026-07-14T11:53:47.384947+00:00"}
+{"message": "initializing process", "level": "INFO", "name": "livekit.agents", "pid": 1687, "timestamp": "2026-07-14T11:53:48.897770+00:00"}
+{"message": "initializing process", "level": "INFO", "name": "livekit.agents", "pid": 1689, "timestamp": "2026-07-14T11:53:48.900723+00:00"}
+{"message": "initializing process", "level": "INFO", "name": "livekit.agents", "pid": 1691, "timestamp": "2026-07-14T11:53:48.903271+00:00"}
+{"message": "initializing process", "level": "INFO", "name": "livekit.agents", "pid": 1693, "timestamp": "2026-07-14T11:53:48.905864+00:00"}
+{"message": "process initialized", "level": "INFO", "name": "livekit.agents", "pid": 1687, "elapsed_time": 0.09, "timestamp": "2026-07-14T11:53:48.985591+00:00"}
+{"message": "process initialized", "level": "INFO", "name": "livekit.agents", "pid": 1689, "elapsed_time": 0.09, "timestamp": "2026-07-14T11:53:48.991090+00:00"}
+{"message": "process initialized", "level": "INFO", "name": "livekit.agents", "pid": 1691, "elapsed_time": 0.09, "timestamp": "2026-07-14T11:53:48.993328+00:00"}
+{"message": "process initialized", "level": "INFO", "name": "livekit.agents", "pid": 1693, "elapsed_time": 0.09, "timestamp": "2026-07-14T11:53:48.994556+00:00"}
+{"message": "initializing process", "level": "INFO", "name": "livekit.agents", "pid": 1703, "timestamp": "2026-07-14T11:53:49.002069+00:00"}
+{"message": "initializing process", "level": "INFO", "name": "livekit.agents", "pid": 1705, "timestamp": "2026-07-14T11:53:49.009717+00:00"}
+{"message": "initializing process", "level": "INFO", "name": "livekit.agents", "pid": 1707, "timestamp": "2026-07-14T11:53:49.016073+00:00"}
+{"message": "initializing process", "level": "INFO", "name": "livekit.agents", "pid": 1709, "timestamp": "2026-07-14T11:53:49.020957+00:00"}
+{"message": "process initialized", "level": "INFO", "name": "livekit.agents", "pid": 1703, "elapsed_time": 0.09, "timestamp": "2026-07-14T11:53:49.091459+00:00"}
+{"message": "process initialized", "level": "INFO", "name": "livekit.agents", "pid": 1705, "elapsed_time": 0.09, "timestamp": "2026-07-14T11:53:49.098581+00:00"}
+{"message": "initializing process", "level": "INFO", "name": "livekit.agents", "pid": 1715, "timestamp": "2026-07-14T11:53:49.105525+00:00"}
+{"message": "process initialized", "level": "INFO", "name": "livekit.agents", "pid": 1707, "elapsed_time": 0.09, "timestamp": "2026-07-14T11:53:49.105798+00:00"}
+{"message": "process initialized", "level": "INFO", "name": "livekit.agents", "pid": 1709, "elapsed_time": 0.09, "timestamp": "2026-07-14T11:53:49.107813+00:00"}
+{"message": "initializing process", "level": "INFO", "name": "livekit.agents", "pid": 1721, "timestamp": "2026-07-14T11:53:49.114270+00:00"}
+{"message": "initializing process", "level": "INFO", "name": "livekit.agents", "pid": 1723, "timestamp": "2026-07-14T11:53:49.120898+00:00"}
+{"message": "initializing process", "level": "INFO", "name": "livekit.agents", "pid": 1725, "timestamp": "2026-07-14T11:53:49.155994+00:00"}
+{"message": "process initialized", "level": "INFO", "name": "livekit.agents", "pid": 1715, "elapsed_time": 0.09, "timestamp": "2026-07-14T11:53:49.195741+00:00"}
+{"message": "process initialized", "level": "INFO", "name": "livekit.agents", "pid": 1721, "elapsed_time": 0.09, "timestamp": "2026-07-14T11:53:49.201795+00:00"}
+{"message": "process initialized", "level": "INFO", "name": "livekit.agents", "pid": 1723, "elapsed_time": 0.09, "timestamp": "2026-07-14T11:53:49.210004+00:00"}
+{"message": "initializing process", "level": "INFO", "name": "livekit.agents", "pid": 1732, "timestamp": "2026-07-14T11:53:49.213281+00:00"}
+{"message": "initializing process", "level": "INFO", "name": "livekit.agents", "pid": 1735, "timestamp": "2026-07-14T11:53:49.220374+00:00"}
+{"message": "initializing process", "level": "INFO", "name": "livekit.agents", "pid": 1737, "timestamp": "2026-07-14T11:53:49.227329+00:00"}
+{"message": "process initialized", "level": "INFO", "name": "livekit.agents", "pid": 1725, "elapsed_time": 0.1, "timestamp": "2026-07-14T11:53:49.255722+00:00"}
+{"message": "initializing process", "level": "INFO", "name": "livekit.agents", "pid": 1741, "timestamp": "2026-07-14T11:53:49.266684+00:00"}
+{"message": "process initialized", "level": "INFO", "name": "livekit.agents", "pid": 1732, "elapsed_time": 0.09, "timestamp": "2026-07-14T11:53:49.301557+00:00"}
+{"message": "process initialized", "level": "INFO", "name": "livekit.agents", "pid": 1735, "elapsed_time": 0.09, "timestamp": "2026-07-14T11:53:49.308071+00:00"}
+{"message": "process initialized", "level": "INFO", "name": "livekit.agents", "pid": 1737, "elapsed_time": 0.09, "timestamp": "2026-07-14T11:53:49.315014+00:00"}
+{"message": "process initialized", "level": "INFO", "name": "livekit.agents", "pid": 1741, "elapsed_time": 0.09, "timestamp": "2026-07-14T11:53:49.356783+00:00"}
+{"message": "registered worker", "level": "INFO", "name": "livekit.agents", "agent_name": "my-agent", "deployment": "", "id": "AW_F7rM7ZTQr7yB", "url": "ws://115.159.81.115:7880", "region": "", "protocol": 17, "timestamp": "2026-07-14T11:53:49.445459+00:00"}
+{"message": "starting worker", "level": "INFO", "name": "livekit.agents", "version": "1.6.5", "rtc-version": "1.1.13", "timestamp": "2026-07-14T11:55:34.803417+00:00"}
+{"message": "plugin registered", "level": "INFO", "name": "livekit.agents", "plugin": "livekit.plugins.ai_coustics", "version": "0.3.0", "timestamp": "2026-07-14T11:55:34.803558+00:00"}
+{"message": "plugin registered", "level": "INFO", "name": "livekit.agents", "plugin": "livekit.plugins.openai", "version": "1.6.5", "timestamp": "2026-07-14T11:55:34.803622+00:00"}
+{"message": "preloading plugins", "level": "INFO", "name": "livekit.agents", "packages": ["livekit.plugins.ai_coustics", "livekit.plugins.openai", "av", "livekit.agents.inference._warmup"], "timestamp": "2026-07-14T11:55:34.803668+00:00"}
+{"message": "HTTP server listening on :8081", "level": "INFO", "name": "livekit.agents", "timestamp": "2026-07-14T11:55:34.806851+00:00"}
+{"message": "initializing process", "level": "INFO", "name": "livekit.agents", "pid": 1842, "timestamp": "2026-07-14T11:55:36.328455+00:00"}
+{"message": "initializing process", "level": "INFO", "name": "livekit.agents", "pid": 1844, "timestamp": "2026-07-14T11:55:36.331469+00:00"}
+{"message": "initializing process", "level": "INFO", "name": "livekit.agents", "pid": 1846, "timestamp": "2026-07-14T11:55:36.334064+00:00"}
+{"message": "initializing process", "level": "INFO", "name": "livekit.agents", "pid": 1848, "timestamp": "2026-07-14T11:55:36.336716+00:00"}
+{"message": "process initialized", "level": "INFO", "name": "livekit.agents", "pid": 1842, "elapsed_time": 0.09, "timestamp": "2026-07-14T11:55:36.415544+00:00"}
+{"message": "process initialized", "level": "INFO", "name": "livekit.agents", "pid": 1844, "elapsed_time": 0.09, "timestamp": "2026-07-14T11:55:36.419481+00:00"}
+{"message": "process initialized", "level": "INFO", "name": "livekit.agents", "pid": 1846, "elapsed_time": 0.09, "timestamp": "2026-07-14T11:55:36.422944+00:00"}
+{"message": "process initialized", "level": "INFO", "name": "livekit.agents", "pid": 1848, "elapsed_time": 0.09, "timestamp": "2026-07-14T11:55:36.423354+00:00"}
+{"message": "initializing process", "level": "INFO", "name": "livekit.agents", "pid": 1858, "timestamp": "2026-07-14T11:55:36.431857+00:00"}
+{"message": "initializing process", "level": "INFO", "name": "livekit.agents", "pid": 1860, "timestamp": "2026-07-14T11:55:36.438943+00:00"}
+{"message": "initializing process", "level": "INFO", "name": "livekit.agents", "pid": 1862, "timestamp": "2026-07-14T11:55:36.445333+00:00"}
+{"message": "initializing process", "level": "INFO", "name": "livekit.agents", "pid": 1864, "timestamp": "2026-07-14T11:55:36.450469+00:00"}
+{"message": "process initialized", "level": "INFO", "name": "livekit.agents", "pid": 1858, "elapsed_time": 0.09, "timestamp": "2026-07-14T11:55:36.519477+00:00"}
+{"message": "process initialized", "level": "INFO", "name": "livekit.agents", "pid": 1860, "elapsed_time": 0.09, "timestamp": "2026-07-14T11:55:36.527312+00:00"}
+{"message": "initializing process", "level": "INFO", "name": "livekit.agents", "pid": 1870, "timestamp": "2026-07-14T11:55:36.532813+00:00"}
+{"message": "process initialized", "level": "INFO", "name": "livekit.agents", "pid": 1862, "elapsed_time": 0.09, "timestamp": "2026-07-14T11:55:36.534864+00:00"}
+{"message": "process initialized", "level": "INFO", "name": "livekit.agents", "pid": 1864, "elapsed_time": 0.09, "timestamp": "2026-07-14T11:55:36.537670+00:00"}
+{"message": "initializing process", "level": "INFO", "name": "livekit.agents", "pid": 1876, "timestamp": "2026-07-14T11:55:36.541821+00:00"}
+{"message": "initializing process", "level": "INFO", "name": "livekit.agents", "pid": 1878, "timestamp": "2026-07-14T11:55:36.548067+00:00"}
+{"message": "initializing process", "level": "INFO", "name": "livekit.agents", "pid": 1880, "timestamp": "2026-07-14T11:55:36.596371+00:00"}
+{"message": "process initialized", "level": "INFO", "name": "livekit.agents", "pid": 1870, "elapsed_time": 0.09, "timestamp": "2026-07-14T11:55:36.622370+00:00"}
+{"message": "process initialized", "level": "INFO", "name": "livekit.agents", "pid": 1876, "elapsed_time": 0.09, "timestamp": "2026-07-14T11:55:36.631453+00:00"}
+{"message": "process initialized", "level": "INFO", "name": "livekit.agents", "pid": 1878, "elapsed_time": 0.09, "timestamp": "2026-07-14T11:55:36.637081+00:00"}
+{"message": "initializing process", "level": "INFO", "name": "livekit.agents", "pid": 1886, "timestamp": "2026-07-14T11:55:36.637609+00:00"}
+{"message": "initializing process", "level": "INFO", "name": "livekit.agents", "pid": 1890, "timestamp": "2026-07-14T11:55:36.645388+00:00"}
+{"message": "initializing process", "level": "INFO", "name": "livekit.agents", "pid": 1892, "timestamp": "2026-07-14T11:55:36.651802+00:00"}
+{"message": "process initialized", "level": "INFO", "name": "livekit.agents", "pid": 1880, "elapsed_time": 0.09, "timestamp": "2026-07-14T11:55:36.684831+00:00"}
+{"message": "initializing process", "level": "INFO", "name": "livekit.agents", "pid": 1896, "timestamp": "2026-07-14T11:55:36.697575+00:00"}
+{"message": "process initialized", "level": "INFO", "name": "livekit.agents", "pid": 1886, "elapsed_time": 0.09, "timestamp": "2026-07-14T11:55:36.725129+00:00"}
+{"message": "process initialized", "level": "INFO", "name": "livekit.agents", "pid": 1890, "elapsed_time": 0.09, "timestamp": "2026-07-14T11:55:36.733679+00:00"}
+{"message": "process initialized", "level": "INFO", "name": "livekit.agents", "pid": 1892, "elapsed_time": 0.09, "timestamp": "2026-07-14T11:55:36.738179+00:00"}
+{"message": "process initialized", "level": "INFO", "name": "livekit.agents", "pid": 1896, "elapsed_time": 0.09, "timestamp": "2026-07-14T11:55:36.786130+00:00"}
+{"message": "registered worker", "level": "INFO", "name": "livekit.agents", "agent_name": "my-agent", "deployment": "", "id": "AW_WBfzkr4mxhXz", "url": "ws://115.159.81.115:7880", "region": "", "protocol": 17, "timestamp": "2026-07-14T11:55:36.885899+00:00"}
+{"message": "received job request", "level": "INFO", "name": "livekit.agents", "job_id": "AJ_VCkaM7HqZfYL", "dispatch_id": "AD_xoVsE9WBPurE", "room": "voice_assistant_room_8296", "room_id": "RM_WN2JvB2hELSr", "agent_name": "my-agent", "resuming": false, "enable_recording": false, "timestamp": "2026-07-14T11:56:02.013780+00:00"}
+{"message": "preemptive_generation is deprecated and will be removed in v2.0. Use turn_handling=TurnHandlingOptions(...) instead", "level": "WARNING", "name": "livekit.agents", "room": "voice_assistant_room_8296", "pid": 1842, "job_id": "AJ_VCkaM7HqZfYL", "timestamp": "2026-07-14T11:56:02.045875+00:00"}
+{"message": "initializing process", "level": "INFO", "name": "livekit.agents", "pid": 1940, "timestamp": "2026-07-14T11:56:02.149253+00:00"}
+{"message": "process initialized", "level": "INFO", "name": "livekit.agents", "pid": 1940, "elapsed_time": 0.09, "timestamp": "2026-07-14T11:56:02.237638+00:00"}
+Nvidia Decoder is supported.
+{"message": "inference is slower than realtime", "level": "WARNING", "name": "livekit.agents", "delay": 0.19529128878563642, "room": "voice_assistant_room_8296", "pid": 1842, "job_id": "AJ_VCkaM7HqZfYL", "timestamp": "2026-07-14T11:56:05.607730+00:00"}
+{"message": "Websocket connected", "level": "INFO", "name": "websocket", "room": "voice_assistant_room_8296", "pid": 1842, "job_id": "AJ_VCkaM7HqZfYL", "timestamp": "2026-07-14T11:56:11.467056+00:00"}
+{"message": "received job request", "level": "INFO", "name": "livekit.agents", "job_id": "AJ_GTFn47jrkSmo", "dispatch_id": "AD_kGa7UpJw48s7", "room": "voice_assistant_room_3965", "room_id": "RM_DFUoSRWpAjyT", "agent_name": "my-agent", "resuming": false, "enable_recording": false, "timestamp": "2026-07-14T11:56:13.198769+00:00"}
+{"message": "preemptive_generation is deprecated and will be removed in v2.0. Use turn_handling=TurnHandlingOptions(...) instead", "level": "WARNING", "name": "livekit.agents", "room": "voice_assistant_room_3965", "pid": 1844, "job_id": "AJ_GTFn47jrkSmo", "timestamp": "2026-07-14T11:56:13.229992+00:00"}
+{"message": "initializing process", "level": "INFO", "name": "livekit.agents", "pid": 1999, "timestamp": "2026-07-14T11:56:13.308737+00:00"}
+{"message": "process initialized", "level": "INFO", "name": "livekit.agents", "pid": 1999, "elapsed_time": 0.09, "timestamp": "2026-07-14T11:56:13.401509+00:00"}
+Nvidia Decoder is supported.
+{"message": "Processing failed: Unable to authorize model use: Model use unauthorized", "level": "ERROR", "name": "livekit.plugins.ai_coustics", "room": "voice_assistant_room_8296", "pid": 1842, "job_id": "AJ_VCkaM7HqZfYL", "timestamp": "2026-07-14T11:56:13.810924+00:00"}
+{"message": "Processing failed: Unable to authorize model use: Model use unauthorized", "level": "ERROR", "name": "livekit.plugins.ai_coustics", "room": "voice_assistant_room_3965", "pid": 1844, "job_id": "AJ_GTFn47jrkSmo", "timestamp": "2026-07-14T11:56:24.953920+00:00"}
+{"message": "Websocket connected", "level": "INFO", "name": "websocket", "room": "voice_assistant_room_8296", "pid": 1842, "job_id": "AJ_VCkaM7HqZfYL", "timestamp": "2026-07-14T11:56:28.686622+00:00"}
+{"message": "closing agent session due to participant disconnect (disable via `RoomInputOptions.close_on_disconnect=False`)", "level": "INFO", "name": "livekit.agents", "room": "voice_assistant_room_3965", "participant": "voice_assistant_user_4397", "reason": "CLIENT_INITIATED", "pid": 1844, "job_id": "AJ_GTFn47jrkSmo", "timestamp": "2026-07-14T11:56:32.993511+00:00"}
+{"message": "received job request", "level": "INFO", "name": "livekit.agents", "job_id": "AJ_h3sMpEuvpamq", "dispatch_id": "AD_Qz5u6sEAEF5J", "room": "voice_assistant_room_3909", "room_id": "RM_n7h5G9HqbQMh", "agent_name": "my-agent", "resuming": false, "enable_recording": false, "timestamp": "2026-07-14T11:56:36.982728+00:00"}
+{"message": "preemptive_generation is deprecated and will be removed in v2.0. Use turn_handling=TurnHandlingOptions(...) instead", "level": "WARNING", "name": "livekit.agents", "room": "voice_assistant_room_3909", "pid": 1846, "job_id": "AJ_h3sMpEuvpamq", "timestamp": "2026-07-14T11:56:37.013410+00:00"}
+{"message": "initializing process", "level": "INFO", "name": "livekit.agents", "pid": 2070, "timestamp": "2026-07-14T11:56:37.122871+00:00"}
+{"message": "process initialized", "level": "INFO", "name": "livekit.agents", "pid": 2070, "elapsed_time": 0.08, "timestamp": "2026-07-14T11:56:37.207962+00:00"}
+Nvidia Decoder is supported.
+{"message": "Websocket connected", "level": "INFO", "name": "websocket", "room": "voice_assistant_room_3909", "pid": 1846, "job_id": "AJ_h3sMpEuvpamq", "timestamp": "2026-07-14T11:56:41.205410+00:00"}
+{"message": "transcript arrives after turn has been committed. consider raising `min_delay` in the endpointing options to accommodate a slow stt. subsequent occurrences will log at debug level.", "level": "WARNING", "name": "livekit.agents", "room": "voice_assistant_room_8296", "pid": 1842, "job_id": "AJ_VCkaM7HqZfYL", "timestamp": "2026-07-14T11:56:42.715226+00:00"}
+{"message": "Websocket connected", "level": "INFO", "name": "websocket", "room": "voice_assistant_room_8296", "pid": 1842, "job_id": "AJ_VCkaM7HqZfYL", "timestamp": "2026-07-14T11:56:43.706128+00:00"}
+{"message": "Websocket connected", "level": "INFO", "name": "websocket", "room": "voice_assistant_room_8296", "pid": 1842, "job_id": "AJ_VCkaM7HqZfYL", "timestamp": "2026-07-14T11:56:45.335612+00:00"}
+{"message": "Processing failed: Unable to authorize model use: Model use unauthorized", "level": "ERROR", "name": "livekit.plugins.ai_coustics", "room": "voice_assistant_room_3909", "pid": 1846, "job_id": "AJ_h3sMpEuvpamq", "timestamp": "2026-07-14T11:56:48.733316+00:00"}
+{"message": "Websocket connected", "level": "INFO", "name": "websocket", "room": "voice_assistant_room_3909", "pid": 1846, "job_id": "AJ_h3sMpEuvpamq", "timestamp": "2026-07-14T11:56:49.321574+00:00"}
+{"message": "Websocket connected", "level": "INFO", "name": "websocket", "room": "voice_assistant_room_3909", "pid": 1846, "job_id": "AJ_h3sMpEuvpamq", "timestamp": "2026-07-14T11:56:52.380304+00:00"}
+{"message": "livekit_api::signal_client:608:livekit_api::signal_client - dropping pass-through signal — no stream available", "level": "WARNING", "name": "livekit", "room": "voice_assistant_room_3965", "pid": 1844, "job_id": "AJ_GTFn47jrkSmo", "timestamp": "2026-07-14T11:56:52.400645+00:00"}
+{"message": "process exiting", "level": "INFO", "name": "livekit.agents", "reason": "room disconnected", "pid": 1844, "job_id": "AJ_GTFn47jrkSmo", "room": "voice_assistant_room_3965", "timestamp": "2026-07-14T11:56:52.412026+00:00"}
+{"message": "_SegmentSynchronizerImpl.on_playback_started called after start_fut is set", "level": "WARNING", "name": "livekit.agents", "impl_id": "SSI_7c06a6e353c3", "room": "voice_assistant_room_8296", "pid": 1842, "job_id": "AJ_VCkaM7HqZfYL", "timestamp": "2026-07-14T11:56:52.675467+00:00"}
+{"message": "Websocket connected", "level": "INFO", "name": "websocket", "room": "voice_assistant_room_3909", "pid": 1846, "job_id": "AJ_h3sMpEuvpamq", "timestamp": "2026-07-14T11:57:02.615306+00:00"}
+{"message": "Websocket connected", "level": "INFO", "name": "websocket", "room": "voice_assistant_room_3909", "pid": 1846, "job_id": "AJ_h3sMpEuvpamq", "timestamp": "2026-07-14T11:57:05.496556+00:00"}
+{"message": "Websocket connected", "level": "INFO", "name": "websocket", "room": "voice_assistant_room_8296", "pid": 1842, "job_id": "AJ_VCkaM7HqZfYL", "timestamp": "2026-07-14T11:57:13.693862+00:00"}
+{"message": "Websocket connected", "level": "INFO", "name": "websocket", "room": "voice_assistant_room_8296", "pid": 1842, "job_id": "AJ_VCkaM7HqZfYL", "timestamp": "2026-07-14T11:57:16.802000+00:00"}
+{"message": "Websocket connected", "level": "INFO", "name": "websocket", "room": "voice_assistant_room_8296", "pid": 1842, "job_id": "AJ_VCkaM7HqZfYL", "timestamp": "2026-07-14T11:57:18.463147+00:00"}
+{"message": "_SegmentSynchronizerImpl.on_playback_started called after start_fut is set", "level": "WARNING", "name": "livekit.agents", "impl_id": "SSI_a9a6649e854d", "room": "voice_assistant_room_8296", "pid": 1842, "job_id": "AJ_VCkaM7HqZfYL", "timestamp": "2026-07-14T11:57:22.713421+00:00"}
+{"message": "Websocket connected", "level": "INFO", "name": "websocket", "room": "voice_assistant_room_3909", "pid": 1846, "job_id": "AJ_h3sMpEuvpamq", "timestamp": "2026-07-14T11:57:28.965794+00:00"}
+{"message": "Websocket connected", "level": "INFO", "name": "websocket", "room": "voice_assistant_room_3909", "pid": 1846, "job_id": "AJ_h3sMpEuvpamq", "timestamp": "2026-07-14T11:57:30.889806+00:00"}
+{"message": "Websocket connected", "level": "INFO", "name": "websocket", "room": "voice_assistant_room_8296", "pid": 1842, "job_id": "AJ_VCkaM7HqZfYL", "timestamp": "2026-07-14T11:57:43.580622+00:00"}
+{"message": "Websocket connected", "level": "INFO", "name": "websocket", "room": "voice_assistant_room_8296", "pid": 1842, "job_id": "AJ_VCkaM7HqZfYL", "timestamp": "2026-07-14T11:57:46.818484+00:00"}
+{"message": "Websocket connected", "level": "INFO", "name": "websocket", "room": "voice_assistant_room_8296", "pid": 1842, "job_id": "AJ_VCkaM7HqZfYL", "timestamp": "2026-07-14T11:57:48.345040+00:00"}
+{"message": "Websocket connected", "level": "INFO", "name": "websocket", "room": "voice_assistant_room_3909", "pid": 1846, "job_id": "AJ_h3sMpEuvpamq", "timestamp": "2026-07-14T11:57:54.310993+00:00"}
+{"message": "Websocket connected", "level": "INFO", "name": "websocket", "room": "voice_assistant_room_8296", "pid": 1842, "job_id": "AJ_VCkaM7HqZfYL", "timestamp": "2026-07-14T11:58:05.572149+00:00"}
+{"message": "Websocket connected", "level": "INFO", "name": "websocket", "room": "voice_assistant_room_8296", "pid": 1842, "job_id": "AJ_VCkaM7HqZfYL", "timestamp": "2026-07-14T11:58:13.739636+00:00"}
+{"message": "closing agent session due to participant disconnect (disable via `RoomInputOptions.close_on_disconnect=False`)", "level": "INFO", "name": "livekit.agents", "room": "voice_assistant_room_8296", "participant": "voice_assistant_user_1175", "reason": "CLIENT_INITIATED", "pid": 1842, "job_id": "AJ_VCkaM7HqZfYL", "timestamp": "2026-07-14T11:58:27.426365+00:00"}
+{"message": "closing agent session due to participant disconnect (disable via `RoomInputOptions.close_on_disconnect=False`)", "level": "INFO", "name": "livekit.agents", "room": "voice_assistant_room_3909", "participant": "voice_assistant_user_9169", "reason": "CLIENT_INITIATED", "pid": 1846, "job_id": "AJ_h3sMpEuvpamq", "timestamp": "2026-07-14T11:58:32.855739+00:00"}
+{"message": "process exiting", "level": "INFO", "name": "livekit.agents", "reason": "parent process shutdown", "pid": 1842, "job_id": "AJ_VCkaM7HqZfYL", "room": "voice_assistant_room_8296", "timestamp": "2026-07-14T11:58:47.402621+00:00"}
+{"message": "livekit::rtc_engine::rtc_session:646:livekit::rtc_engine::rtc_session - publisher data channel '_reliable' closed unexpectedly", "level": "ERROR", "name": "livekit", "room": "voice_assistant_room_8296", "pid": 1842, "job_id": "AJ_VCkaM7HqZfYL", "timestamp": "2026-07-14T11:58:47.405850+00:00"}
+{"message": "livekit::rtc_engine::rtc_session:646:livekit::rtc_engine::rtc_session - publisher data channel '_lossy' closed unexpectedly", "level": "ERROR", "name": "livekit", "pid": 1842, "job_id": "AJ_VCkaM7HqZfYL", "room": "voice_assistant_room_8296", "timestamp": "2026-07-14T11:58:47.407443+00:00"}
+{"message": "livekit::rtc_engine::rtc_session:646:livekit::rtc_engine::rtc_session - publisher data channel '_data_track' closed unexpectedly", "level": "ERROR", "name": "livekit", "pid": 1842, "job_id": "AJ_VCkaM7HqZfYL", "room": "voice_assistant_room_8296", "timestamp": "2026-07-14T11:58:47.407736+00:00"}
+{"message": "livekit_api::signal_client:608:livekit_api::signal_client - dropping pass-through signal — no stream available", "level": "WARNING", "name": "livekit", "pid": 1842, "job_id": "AJ_VCkaM7HqZfYL", "room": "voice_assistant_room_8296", "timestamp": "2026-07-14T11:58:47.408994+00:00"}
+{"message": "livekit_ffi::server:260:livekit_ffi::server - Attempted to drop unknown FFI handle: 16", "level": "WARNING", "name": "livekit", "pid": 1842, "job_id": "AJ_VCkaM7HqZfYL", "room": "voice_assistant_room_8296", "timestamp": "2026-07-14T11:58:47.410896+00:00"}
+{"message": "process exiting", "level": "INFO", "name": "livekit.agents", "reason": "parent process shutdown", "pid": 1846, "job_id": "AJ_h3sMpEuvpamq", "room": "voice_assistant_room_3909", "timestamp": "2026-07-14T11:58:52.400951+00:00"}
+{"message": "livekit::rtc_engine::rtc_session:646:livekit::rtc_engine::rtc_session - publisher data channel '_reliable' closed unexpectedly", "level": "ERROR", "name": "livekit", "room": "voice_assistant_room_3909", "pid": 1846, "job_id": "AJ_h3sMpEuvpamq", "timestamp": "2026-07-14T11:58:52.402906+00:00"}
+{"message": "livekit::rtc_engine::rtc_session:646:livekit::rtc_engine::rtc_session - publisher data channel '_lossy' closed unexpectedly", "level": "ERROR", "name": "livekit", "room": "voice_assistant_room_3909", "pid": 1846, "job_id": "AJ_h3sMpEuvpamq", "timestamp": "2026-07-14T11:58:52.405195+00:00"}
+{"message": "livekit::rtc_engine::rtc_session:646:livekit::rtc_engine::rtc_session - publisher data channel '_data_track' closed unexpectedly", "level": "ERROR", "name": "livekit", "pid": 1846, "job_id": "AJ_h3sMpEuvpamq", "room": "voice_assistant_room_3909", "timestamp": "2026-07-14T11:58:52.406765+00:00"}
+{"message": "livekit_api::signal_client:608:livekit_api::signal_client - dropping pass-through signal — no stream available", "level": "WARNING", "name": "livekit", "pid": 1846, "job_id": "AJ_h3sMpEuvpamq", "room": "voice_assistant_room_3909", "timestamp": "2026-07-14T11:58:52.409670+00:00"}
+{"message": "livekit_ffi::server:260:livekit_ffi::server - Attempted to drop unknown FFI handle: 14", "level": "WARNING", "name": "livekit", "pid": 1846, "job_id": "AJ_h3sMpEuvpamq", "room": "voice_assistant_room_3909", "timestamp": "2026-07-14T11:58:52.411446+00:00"}
+{"message": "draining worker", "level": "INFO", "name": "livekit.agents", "id": "AW_WBfzkr4mxhXz", "timeout": 3600, "timestamp": "2026-07-14T12:33:22.484277+00:00"}
+{"message": "shutting down worker", "level": "INFO", "name": "livekit.agents", "id": "AW_WBfzkr4mxhXz", "timestamp": "2026-07-14T12:33:22.486550+00:00"}
+{"message": "starting worker", "level": "INFO", "name": "livekit.agents", "version": "1.6.5", "rtc-version": "1.1.13", "timestamp": "2026-07-14T12:34:22.218057+00:00"}
+{"message": "plugin registered", "level": "INFO", "name": "livekit.agents", "plugin": "livekit.plugins.ai_coustics", "version": "0.3.0", "timestamp": "2026-07-14T12:34:22.218194+00:00"}
+{"message": "plugin registered", "level": "INFO", "name": "livekit.agents", "plugin": "livekit.plugins.openai", "version": "1.6.5", "timestamp": "2026-07-14T12:34:22.218261+00:00"}
+{"message": "preloading plugins", "level": "INFO", "name": "livekit.agents", "packages": ["livekit.plugins.ai_coustics", "livekit.plugins.openai", "av", "livekit.agents.inference._warmup"], "timestamp": "2026-07-14T12:34:22.218311+00:00"}
+{"message": "HTTP server listening on :8081", "level": "INFO", "name": "livekit.agents", "timestamp": "2026-07-14T12:34:22.221204+00:00"}
+{"message": "initializing process", "level": "INFO", "name": "livekit.agents", "pid": 4003, "timestamp": "2026-07-14T12:34:23.912356+00:00"}
+{"message": "initializing process", "level": "INFO", "name": "livekit.agents", "pid": 4005, "timestamp": "2026-07-14T12:34:23.916585+00:00"}
+{"message": "initializing process", "level": "INFO", "name": "livekit.agents", "pid": 4007, "timestamp": "2026-07-14T12:34:23.919646+00:00"}
+{"message": "initializing process", "level": "INFO", "name": "livekit.agents", "pid": 4009, "timestamp": "2026-07-14T12:34:23.922835+00:00"}
+{"message": "process initialized", "level": "INFO", "name": "livekit.agents", "pid": 4003, "elapsed_time": 0.09, "timestamp": "2026-07-14T12:34:24.000950+00:00"}
+{"message": "process initialized", "level": "INFO", "name": "livekit.agents", "pid": 4005, "elapsed_time": 0.09, "timestamp": "2026-07-14T12:34:24.006063+00:00"}
+{"message": "process initialized", "level": "INFO", "name": "livekit.agents", "pid": 4007, "elapsed_time": 0.09, "timestamp": "2026-07-14T12:34:24.007600+00:00"}
+{"message": "process initialized", "level": "INFO", "name": "livekit.agents", "pid": 4009, "elapsed_time": 0.09, "timestamp": "2026-07-14T12:34:24.012174+00:00"}
+{"message": "initializing process", "level": "INFO", "name": "livekit.agents", "pid": 4019, "timestamp": "2026-07-14T12:34:24.016001+00:00"}
+{"message": "initializing process", "level": "INFO", "name": "livekit.agents", "pid": 4021, "timestamp": "2026-07-14T12:34:24.025495+00:00"}
+{"message": "initializing process", "level": "INFO", "name": "livekit.agents", "pid": 4023, "timestamp": "2026-07-14T12:34:24.033005+00:00"}
+{"message": "initializing process", "level": "INFO", "name": "livekit.agents", "pid": 4025, "timestamp": "2026-07-14T12:34:24.038754+00:00"}
+{"message": "process initialized", "level": "INFO", "name": "livekit.agents", "pid": 4019, "elapsed_time": 0.09, "timestamp": "2026-07-14T12:34:24.106012+00:00"}
+{"message": "process initialized", "level": "INFO", "name": "livekit.agents", "pid": 4021, "elapsed_time": 0.09, "timestamp": "2026-07-14T12:34:24.115988+00:00"}
+{"message": "initializing process", "level": "INFO", "name": "livekit.agents", "pid": 4031, "timestamp": "2026-07-14T12:34:24.120693+00:00"}
+{"message": "process initialized", "level": "INFO", "name": "livekit.agents", "pid": 4023, "elapsed_time": 0.09, "timestamp": "2026-07-14T12:34:24.121453+00:00"}
+{"message": "process initialized", "level": "INFO", "name": "livekit.agents", "pid": 4025, "elapsed_time": 0.09, "timestamp": "2026-07-14T12:34:24.127826+00:00"}
+{"message": "initializing process", "level": "INFO", "name": "livekit.agents", "pid": 4037, "timestamp": "2026-07-14T12:34:24.131768+00:00"}
+{"message": "initializing process", "level": "INFO", "name": "livekit.agents", "pid": 4039, "timestamp": "2026-07-14T12:34:24.138208+00:00"}
+{"message": "initializing process", "level": "INFO", "name": "livekit.agents", "pid": 4041, "timestamp": "2026-07-14T12:34:24.177254+00:00"}
+{"message": "process initialized", "level": "INFO", "name": "livekit.agents", "pid": 4031, "elapsed_time": 0.09, "timestamp": "2026-07-14T12:34:24.209981+00:00"}
+{"message": "process initialized", "level": "INFO", "name": "livekit.agents", "pid": 4037, "elapsed_time": 0.09, "timestamp": "2026-07-14T12:34:24.219217+00:00"}
+{"message": "initializing process", "level": "INFO", "name": "livekit.agents", "pid": 4047, "timestamp": "2026-07-14T12:34:24.224576+00:00"}
+{"message": "process initialized", "level": "INFO", "name": "livekit.agents", "pid": 4039, "elapsed_time": 0.09, "timestamp": "2026-07-14T12:34:24.225844+00:00"}
+{"message": "initializing process", "level": "INFO", "name": "livekit.agents", "pid": 4051, "timestamp": "2026-07-14T12:34:24.234189+00:00"}
+{"message": "initializing process", "level": "INFO", "name": "livekit.agents", "pid": 4053, "timestamp": "2026-07-14T12:34:24.241623+00:00"}
+{"message": "process initialized", "level": "INFO", "name": "livekit.agents", "pid": 4041, "elapsed_time": 0.09, "timestamp": "2026-07-14T12:34:24.266208+00:00"}
+{"message": "initializing process", "level": "INFO", "name": "livekit.agents", "pid": 4057, "timestamp": "2026-07-14T12:34:24.280191+00:00"}
+{"message": "process initialized", "level": "INFO", "name": "livekit.agents", "pid": 4047, "elapsed_time": 0.09, "timestamp": "2026-07-14T12:34:24.315784+00:00"}
+{"message": "process initialized", "level": "INFO", "name": "livekit.agents", "pid": 4051, "elapsed_time": 0.09, "timestamp": "2026-07-14T12:34:24.324072+00:00"}
+{"message": "process initialized", "level": "INFO", "name": "livekit.agents", "pid": 4053, "elapsed_time": 0.09, "timestamp": "2026-07-14T12:34:24.332588+00:00"}
+{"message": "process initialized", "level": "INFO", "name": "livekit.agents", "pid": 4057, "elapsed_time": 0.09, "timestamp": "2026-07-14T12:34:24.370298+00:00"}
+{"message": "registered worker", "level": "INFO", "name": "livekit.agents", "agent_name": "my-agent", "deployment": "", "id": "AW_S6nEKUqJX2sv", "url": "ws://115.159.81.115:7880", "region": "", "protocol": 17, "timestamp": "2026-07-14T12:34:24.457105+00:00"}
+{"message": "received job request", "level": "INFO", "name": "livekit.agents", "job_id": "AJ_DjbiZwHmeXuy", "dispatch_id": "AD_FNo7NtbW37AY", "room": "room-0-KootHpR68BPn", "room_id": "RM_7797oUSC4Ljx", "agent_name": "my-agent", "resuming": false, "enable_recording": false, "timestamp": "2026-07-14T12:34:54.687974+00:00"}
+{"message": "preemptive_generation is deprecated and will be removed in v2.0. Use turn_handling=TurnHandlingOptions(...) instead", "level": "WARNING", "name": "livekit.agents", "room": "room-0-KootHpR68BPn", "pid": 4003, "job_id": "AJ_DjbiZwHmeXuy", "timestamp": "2026-07-14T12:34:54.715514+00:00"}
+{"message": "initializing process", "level": "INFO", "name": "livekit.agents", "pid": 4117, "timestamp": "2026-07-14T12:34:54.785305+00:00"}
+{"message": "process initialized", "level": "INFO", "name": "livekit.agents", "pid": 4117, "elapsed_time": 0.09, "timestamp": "2026-07-14T12:34:54.874033+00:00"}
+Nvidia Decoder is supported.
+{"message": "Websocket connected", "level": "INFO", "name": "websocket", "room": "room-0-KootHpR68BPn", "pid": 4003, "job_id": "AJ_DjbiZwHmeXuy", "timestamp": "2026-07-14T12:34:57.533526+00:00"}
+{"message": "Processing failed: Unable to authorize model use: Model use unauthorized", "level": "ERROR", "name": "livekit.plugins.ai_coustics", "room": "room-0-KootHpR68BPn", "pid": 4003, "job_id": "AJ_DjbiZwHmeXuy", "timestamp": "2026-07-14T12:35:06.865758+00:00"}
+{"message": "Websocket connected", "level": "INFO", "name": "websocket", "room": "room-0-KootHpR68BPn", "pid": 4003, "job_id": "AJ_DjbiZwHmeXuy", "timestamp": "2026-07-14T12:35:09.541705+00:00"}
+{"message": "Websocket connected", "level": "INFO", "name": "websocket", "room": "room-0-KootHpR68BPn", "pid": 4003, "job_id": "AJ_DjbiZwHmeXuy", "timestamp": "2026-07-14T12:35:11.927664+00:00"}
+{"message": "closing agent session due to participant disconnect (disable via `RoomInputOptions.close_on_disconnect=False`)", "level": "INFO", "name": "livekit.agents", "room": "room-0-KootHpR68BPn", "participant": "echo-participant", "reason": "CLIENT_INITIATED", "pid": 4003, "job_id": "AJ_DjbiZwHmeXuy", "timestamp": "2026-07-14T12:35:23.312457+00:00"}
+{"message": "livekit::rtc_engine::rtc_session:646:livekit::rtc_engine::rtc_session - publisher data channel '_reliable' closed unexpectedly", "level": "ERROR", "name": "livekit", "room": "room-0-KootHpR68BPn", "pid": 4003, "job_id": "AJ_DjbiZwHmeXuy", "timestamp": "2026-07-14T12:35:43.288823+00:00"}
+{"message": "livekit::rtc_engine::rtc_session:646:livekit::rtc_engine::rtc_session - publisher data channel '_lossy' closed unexpectedly", "level": "ERROR", "name": "livekit", "room": "room-0-KootHpR68BPn", "pid": 4003, "job_id": "AJ_DjbiZwHmeXuy", "timestamp": "2026-07-14T12:35:43.290554+00:00"}
+{"message": "livekit::rtc_engine::rtc_session:646:livekit::rtc_engine::rtc_session - publisher data channel '_data_track' closed unexpectedly", "level": "ERROR", "name": "livekit", "room": "room-0-KootHpR68BPn", "pid": 4003, "job_id": "AJ_DjbiZwHmeXuy", "timestamp": "2026-07-14T12:35:43.291158+00:00"}
+{"message": "process exiting", "level": "INFO", "name": "livekit.agents", "reason": "parent process shutdown", "pid": 4003, "job_id": "AJ_DjbiZwHmeXuy", "room": "room-0-KootHpR68BPn", "timestamp": "2026-07-14T12:35:43.297252+00:00"}
+{"message": "livekit_api::signal_client:608:livekit_api::signal_client - dropping pass-through signal — no stream available", "level": "WARNING", "name": "livekit", "room": "room-0-KootHpR68BPn", "pid": 4003, "job_id": "AJ_DjbiZwHmeXuy", "timestamp": "2026-07-14T12:35:43.302183+00:00"}
+{"message": "livekit_ffi::server:260:livekit_ffi::server - Attempted to drop unknown FFI handle: 16", "level": "WARNING", "name": "livekit", "pid": 4003, "job_id": "AJ_DjbiZwHmeXuy", "room": "room-0-KootHpR68BPn", "timestamp": "2026-07-14T12:35:43.305343+00:00"}
+{"message": "received job request", "level": "INFO", "name": "livekit.agents", "job_id": "AJ_vRyxaudhBAmH", "dispatch_id": "AD_GpUHDzWpCNvg", "room": "room-0-8bxDC5uVV7fC", "room_id": "RM_pDNJLen9kAwv", "agent_name": "my-agent", "resuming": false, "enable_recording": false, "timestamp": "2026-07-14T12:36:07.895915+00:00"}
+{"message": "preemptive_generation is deprecated and will be removed in v2.0. Use turn_handling=TurnHandlingOptions(...) instead", "level": "WARNING", "name": "livekit.agents", "room": "room-0-8bxDC5uVV7fC", "pid": 4005, "job_id": "AJ_vRyxaudhBAmH", "timestamp": "2026-07-14T12:36:07.923784+00:00"}
+{"message": "initializing process", "level": "INFO", "name": "livekit.agents", "pid": 4253, "timestamp": "2026-07-14T12:36:07.942785+00:00"}
+{"message": "process initialized", "level": "INFO", "name": "livekit.agents", "pid": 4253, "elapsed_time": 0.09, "timestamp": "2026-07-14T12:36:08.032870+00:00"}
+Nvidia Decoder is supported.
+{"message": "Websocket connected", "level": "INFO", "name": "websocket", "room": "room-0-8bxDC5uVV7fC", "pid": 4005, "job_id": "AJ_vRyxaudhBAmH", "timestamp": "2026-07-14T12:36:10.624174+00:00"}
+{"message": "received job request", "level": "INFO", "name": "livekit.agents", "job_id": "AJ_rspoMyj6gCwq", "dispatch_id": "AD_ii8638SCutEP", "room": "room-1-a8hhkRbzUaLz", "room_id": "RM_V6WYBQFNGuD5", "agent_name": "my-agent", "resuming": false, "enable_recording": false, "timestamp": "2026-07-14T12:36:11.149022+00:00"}
+{"message": "preemptive_generation is deprecated and will be removed in v2.0. Use turn_handling=TurnHandlingOptions(...) instead", "level": "WARNING", "name": "livekit.agents", "room": "room-1-a8hhkRbzUaLz", "pid": 4007, "job_id": "AJ_rspoMyj6gCwq", "timestamp": "2026-07-14T12:36:11.176026+00:00"}
+{"message": "initializing process", "level": "INFO", "name": "livekit.agents", "pid": 4333, "timestamp": "2026-07-14T12:36:11.258798+00:00"}
+{"message": "process initialized", "level": "INFO", "name": "livekit.agents", "pid": 4333, "elapsed_time": 0.09, "timestamp": "2026-07-14T12:36:11.345645+00:00"}
+Nvidia Decoder is supported.
+{"message": "Websocket connected", "level": "INFO", "name": "websocket", "room": "room-1-a8hhkRbzUaLz", "pid": 4007, "job_id": "AJ_rspoMyj6gCwq", "timestamp": "2026-07-14T12:36:13.908010+00:00"}
+{"message": "Processing failed: Unable to authorize model use: Model use unauthorized", "level": "ERROR", "name": "livekit.plugins.ai_coustics", "room": "room-0-8bxDC5uVV7fC", "pid": 4005, "job_id": "AJ_vRyxaudhBAmH", "timestamp": "2026-07-14T12:36:20.106194+00:00"}
+{"message": "Websocket connected", "level": "INFO", "name": "websocket", "room": "room-0-8bxDC5uVV7fC", "pid": 4005, "job_id": "AJ_vRyxaudhBAmH", "timestamp": "2026-07-14T12:36:22.494190+00:00"}
+{"message": "Processing failed: Unable to authorize model use: Model use unauthorized", "level": "ERROR", "name": "livekit.plugins.ai_coustics", "room": "room-1-a8hhkRbzUaLz", "pid": 4007, "job_id": "AJ_rspoMyj6gCwq", "timestamp": "2026-07-14T12:36:23.188560+00:00"}
+{"message": "Websocket connected", "level": "INFO", "name": "websocket", "room": "room-0-8bxDC5uVV7fC", "pid": 4005, "job_id": "AJ_vRyxaudhBAmH", "timestamp": "2026-07-14T12:36:24.800454+00:00"}
+{"message": "Websocket connected", "level": "INFO", "name": "websocket", "room": "room-1-a8hhkRbzUaLz", "pid": 4007, "job_id": "AJ_rspoMyj6gCwq", "timestamp": "2026-07-14T12:36:25.762035+00:00"}
+{"message": "Websocket connected", "level": "INFO", "name": "websocket", "room": "room-1-a8hhkRbzUaLz", "pid": 4007, "job_id": "AJ_rspoMyj6gCwq", "timestamp": "2026-07-14T12:36:28.071790+00:00"}
+{"message": "closing agent session due to participant disconnect (disable via `RoomInputOptions.close_on_disconnect=False`)", "level": "INFO", "name": "livekit.agents", "room": "room-1-a8hhkRbzUaLz", "participant": "echo-participant", "reason": "CLIENT_INITIATED", "pid": 4007, "job_id": "AJ_rspoMyj6gCwq", "timestamp": "2026-07-14T12:36:36.569834+00:00"}
+{"message": "closing agent session due to participant disconnect (disable via `RoomInputOptions.close_on_disconnect=False`)", "level": "INFO", "name": "livekit.agents", "room": "room-0-8bxDC5uVV7fC", "participant": "echo-participant", "reason": "CLIENT_INITIATED", "pid": 4005, "job_id": "AJ_vRyxaudhBAmH", "timestamp": "2026-07-14T12:36:36.572881+00:00"}
+{"message": "process exiting", "level": "INFO", "name": "livekit.agents", "reason": "parent process shutdown", "pid": 4007, "job_id": "AJ_rspoMyj6gCwq", "room": "room-1-a8hhkRbzUaLz", "timestamp": "2026-07-14T12:36:56.303465+00:00"}
+{"message": "process exiting", "level": "INFO", "name": "livekit.agents", "reason": "parent process shutdown", "pid": 4005, "job_id": "AJ_vRyxaudhBAmH", "room": "room-0-8bxDC5uVV7fC", "timestamp": "2026-07-14T12:36:56.309273+00:00"}
+{"message": "livekit_api::signal_client:608:livekit_api::signal_client - dropping pass-through signal — no stream available", "level": "WARNING", "name": "livekit", "pid": 4007, "job_id": "AJ_rspoMyj6gCwq", "room": "room-1-a8hhkRbzUaLz", "timestamp": "2026-07-14T12:36:56.309420+00:00"}
+{"message": "livekit_ffi::server:260:livekit_ffi::server - Attempted to drop unknown FFI handle: 12", "level": "WARNING", "name": "livekit", "pid": 4007, "job_id": "AJ_rspoMyj6gCwq", "room": "room-1-a8hhkRbzUaLz", "timestamp": "2026-07-14T12:36:56.312314+00:00"}
+{"message": "livekit::rtc_engine::rtc_session:646:livekit::rtc_engine::rtc_session - publisher data channel '_reliable' closed unexpectedly", "level": "ERROR", "name": "livekit", "room": "room-0-8bxDC5uVV7fC", "pid": 4005, "job_id": "AJ_vRyxaudhBAmH", "timestamp": "2026-07-14T12:36:56.310774+00:00"}
+{"message": "livekit::rtc_engine::rtc_session:646:livekit::rtc_engine::rtc_session - publisher data channel '_lossy' closed unexpectedly", "level": "ERROR", "name": "livekit", "room": "room-0-8bxDC5uVV7fC", "pid": 4005, "job_id": "AJ_vRyxaudhBAmH", "timestamp": "2026-07-14T12:36:56.312056+00:00"}
+{"message": "livekit::rtc_engine::rtc_session:646:livekit::rtc_engine::rtc_session - publisher data channel '_data_track' closed unexpectedly", "level": "ERROR", "name": "livekit", "room": "room-0-8bxDC5uVV7fC", "pid": 4005, "job_id": "AJ_vRyxaudhBAmH", "timestamp": "2026-07-14T12:36:56.312938+00:00"}
+{"message": "livekit_api::signal_client:608:livekit_api::signal_client - dropping pass-through signal — no stream available", "level": "WARNING", "name": "livekit", "pid": 4005, "job_id": "AJ_vRyxaudhBAmH", "room": "room-0-8bxDC5uVV7fC", "timestamp": "2026-07-14T12:36:56.317335+00:00"}
+{"message": "livekit_ffi::server:260:livekit_ffi::server - Attempted to drop unknown FFI handle: 20", "level": "WARNING", "name": "livekit", "pid": 4005, "job_id": "AJ_vRyxaudhBAmH", "room": "room-0-8bxDC5uVV7fC", "timestamp": "2026-07-14T12:36:56.319279+00:00"}
+{"message": "received job request", "level": "INFO", "name": "livekit.agents", "job_id": "AJ_npGxBv9BkZf2", "dispatch_id": "AD_67wPykFQ8GZV", "room": "room-0-fBCXCsJZbGHf", "room_id": "RM_wqLipXEyPmax", "agent_name": "my-agent", "resuming": false, "enable_recording": false, "timestamp": "2026-07-14T12:38:57.725759+00:00"}
+{"message": "preemptive_generation is deprecated and will be removed in v2.0. Use turn_handling=TurnHandlingOptions(...) instead", "level": "WARNING", "name": "livekit.agents", "room": "room-0-fBCXCsJZbGHf", "pid": 4009, "job_id": "AJ_npGxBv9BkZf2", "timestamp": "2026-07-14T12:38:57.753313+00:00"}
+{"message": "initializing process", "level": "INFO", "name": "livekit.agents", "pid": 4597, "timestamp": "2026-07-14T12:38:57.842100+00:00"}
+{"message": "process initialized", "level": "INFO", "name": "livekit.agents", "pid": 4597, "elapsed_time": 0.09, "timestamp": "2026-07-14T12:38:57.932262+00:00"}
+Nvidia Decoder is supported.
+{"message": "Websocket connected", "level": "INFO", "name": "websocket", "room": "room-0-fBCXCsJZbGHf", "pid": 4009, "job_id": "AJ_npGxBv9BkZf2", "timestamp": "2026-07-14T12:39:00.394500+00:00"}
+{"message": "received job request", "level": "INFO", "name": "livekit.agents", "job_id": "AJ_xXsLi9eb6Yp6", "dispatch_id": "AD_UzUWkawxc7Es", "room": "room-1-B2ArNhoinDPe", "room_id": "RM_7XBcLG2ArDM8", "agent_name": "my-agent", "resuming": false, "enable_recording": false, "timestamp": "2026-07-14T12:39:00.840023+00:00"}
+{"message": "preemptive_generation is deprecated and will be removed in v2.0. Use turn_handling=TurnHandlingOptions(...) instead", "level": "WARNING", "name": "livekit.agents", "room": "room-1-B2ArNhoinDPe", "pid": 4019, "job_id": "AJ_xXsLi9eb6Yp6", "timestamp": "2026-07-14T12:39:00.867487+00:00"}
+{"message": "initializing process", "level": "INFO", "name": "livekit.agents", "pid": 4652, "timestamp": "2026-07-14T12:39:00.954245+00:00"}
+{"message": "process initialized", "level": "INFO", "name": "livekit.agents", "pid": 4652, "elapsed_time": 0.09, "timestamp": "2026-07-14T12:39:01.043325+00:00"}
+Nvidia Decoder is supported.
+{"message": "received job request", "level": "INFO", "name": "livekit.agents", "job_id": "AJ_iq4RyiiAqyUL", "dispatch_id": "AD_jEhr9vA3Vge4", "room": "room-2-c5HorVLwhzrX", "room_id": "RM_86g44Txzfjcx", "agent_name": "my-agent", "resuming": false, "enable_recording": false, "timestamp": "2026-07-14T12:39:03.915358+00:00"}
+{"message": "preemptive_generation is deprecated and will be removed in v2.0. Use turn_handling=TurnHandlingOptions(...) instead", "level": "WARNING", "name": "livekit.agents", "room": "room-2-c5HorVLwhzrX", "pid": 4021, "job_id": "AJ_iq4RyiiAqyUL", "timestamp": "2026-07-14T12:39:03.942412+00:00"}
+{"message": "initializing process", "level": "INFO", "name": "livekit.agents", "pid": 4679, "timestamp": "2026-07-14T12:39:03.970289+00:00"}
+{"message": "process initialized", "level": "INFO", "name": "livekit.agents", "pid": 4679, "elapsed_time": 0.09, "timestamp": "2026-07-14T12:39:04.059100+00:00"}
+Nvidia Decoder is supported.
+{"message": "Websocket connected", "level": "INFO", "name": "websocket", "room": "room-1-B2ArNhoinDPe", "pid": 4019, "job_id": "AJ_xXsLi9eb6Yp6", "timestamp": "2026-07-14T12:39:04.342411+00:00"}
+{"message": "received job request", "level": "INFO", "name": "livekit.agents", "job_id": "AJ_5PmLUhVGyZP5", "dispatch_id": "AD_a2fPnrhTUWiM", "room": "room-3-gGfCLTYJGxRL", "room_id": "RM_y8YxKWwbAu3D", "agent_name": "my-agent", "resuming": false, "enable_recording": false, "timestamp": "2026-07-14T12:39:07.002486+00:00"}
+{"message": "preemptive_generation is deprecated and will be removed in v2.0. Use turn_handling=TurnHandlingOptions(...) instead", "level": "WARNING", "name": "livekit.agents", "room": "room-3-gGfCLTYJGxRL", "pid": 4023, "job_id": "AJ_5PmLUhVGyZP5", "timestamp": "2026-07-14T12:39:07.029631+00:00"}
+{"message": "initializing process", "level": "INFO", "name": "livekit.agents", "pid": 4761, "timestamp": "2026-07-14T12:39:07.090692+00:00"}
+{"message": "process initialized", "level": "INFO", "name": "livekit.agents", "pid": 4761, "elapsed_time": 0.09, "timestamp": "2026-07-14T12:39:07.180847+00:00"}
+Nvidia Decoder is supported.
+{"message": "Websocket connected", "level": "INFO", "name": "websocket", "room": "room-2-c5HorVLwhzrX", "pid": 4021, "job_id": "AJ_iq4RyiiAqyUL", "timestamp": "2026-07-14T12:39:07.426846+00:00"}
+{"message": "Processing failed: Unable to authorize model use: Model use unauthorized", "level": "ERROR", "name": "livekit.plugins.ai_coustics", "room": "room-0-fBCXCsJZbGHf", "pid": 4009, "job_id": "AJ_npGxBv9BkZf2", "timestamp": "2026-07-14T12:39:09.805851+00:00"}
+{"message": "Websocket connected", "level": "INFO", "name": "websocket", "room": "room-3-gGfCLTYJGxRL", "pid": 4023, "job_id": "AJ_5PmLUhVGyZP5", "timestamp": "2026-07-14T12:39:10.080840+00:00"}
+{"message": "received job request", "level": "INFO", "name": "livekit.agents", "job_id": "AJ_i4dGvTADdzdC", "dispatch_id": "AD_uF8QpPtoRqBq", "room": "room-4-8bT22k4ae8z8", "room_id": "RM_LASLxy3RNh6j", "agent_name": "my-agent", "resuming": false, "enable_recording": false, "timestamp": "2026-07-14T12:39:10.163005+00:00"}
+{"message": "preemptive_generation is deprecated and will be removed in v2.0. Use turn_handling=TurnHandlingOptions(...) instead", "level": "WARNING", "name": "livekit.agents", "room": "room-4-8bT22k4ae8z8", "pid": 4025, "job_id": "AJ_i4dGvTADdzdC", "timestamp": "2026-07-14T12:39:10.189993+00:00"}
+{"message": "initializing process", "level": "INFO", "name": "livekit.agents", "pid": 4796, "timestamp": "2026-07-14T12:39:10.207211+00:00"}
+{"message": "process initialized", "level": "INFO", "name": "livekit.agents", "pid": 4796, "elapsed_time": 0.09, "timestamp": "2026-07-14T12:39:10.295452+00:00"}
+Nvidia Decoder is supported.
+{"message": "Websocket connected", "level": "INFO", "name": "websocket", "room": "room-0-fBCXCsJZbGHf", "pid": 4009, "job_id": "AJ_npGxBv9BkZf2", "timestamp": "2026-07-14T12:39:12.565928+00:00"}
+{"message": "Processing failed: Unable to authorize model use: Model use unauthorized", "level": "ERROR", "name": "livekit.plugins.ai_coustics", "room": "room-1-B2ArNhoinDPe", "pid": 4019, "job_id": "AJ_xXsLi9eb6Yp6", "timestamp": "2026-07-14T12:39:12.928340+00:00"}
+{"message": "Websocket connected", "level": "INFO", "name": "websocket", "room": "room-4-8bT22k4ae8z8", "pid": 4025, "job_id": "AJ_i4dGvTADdzdC", "timestamp": "2026-07-14T12:39:12.995883+00:00"}
+{"message": "Websocket connected", "level": "INFO", "name": "websocket", "room": "room-0-fBCXCsJZbGHf", "pid": 4009, "job_id": "AJ_npGxBv9BkZf2", "timestamp": "2026-07-14T12:39:15.822117+00:00"}
+{"message": "Processing failed: Unable to authorize model use: Model use unauthorized", "level": "ERROR", "name": "livekit.plugins.ai_coustics", "room": "room-2-c5HorVLwhzrX", "pid": 4021, "job_id": "AJ_iq4RyiiAqyUL", "timestamp": "2026-07-14T12:39:16.087509+00:00"}
+{"message": "Websocket connected", "level": "INFO", "name": "websocket", "room": "room-1-B2ArNhoinDPe", "pid": 4019, "job_id": "AJ_xXsLi9eb6Yp6", "timestamp": "2026-07-14T12:39:16.566189+00:00"}
+{"message": "Websocket connected", "level": "INFO", "name": "websocket", "room": "room-1-B2ArNhoinDPe", "pid": 4019, "job_id": "AJ_xXsLi9eb6Yp6", "timestamp": "2026-07-14T12:39:18.834435+00:00"}
+{"message": "Processing failed: Unable to authorize model use: Model use unauthorized", "level": "ERROR", "name": "livekit.plugins.ai_coustics", "room": "room-3-gGfCLTYJGxRL", "pid": 4023, "job_id": "AJ_5PmLUhVGyZP5", "timestamp": "2026-07-14T12:39:18.980051+00:00"}
+{"message": "Websocket connected", "level": "INFO", "name": "websocket", "room": "room-2-c5HorVLwhzrX", "pid": 4021, "job_id": "AJ_iq4RyiiAqyUL", "timestamp": "2026-07-14T12:39:19.413551+00:00"}
+{"message": "Websocket connected", "level": "INFO", "name": "websocket", "room": "room-2-c5HorVLwhzrX", "pid": 4021, "job_id": "AJ_iq4RyiiAqyUL", "timestamp": "2026-07-14T12:39:21.768185+00:00"}
+{"message": "Websocket connected", "level": "INFO", "name": "websocket", "room": "room-3-gGfCLTYJGxRL", "pid": 4023, "job_id": "AJ_5PmLUhVGyZP5", "timestamp": "2026-07-14T12:39:22.014180+00:00"}
+{"message": "Processing failed: Unable to authorize model use: Model use unauthorized", "level": "ERROR", "name": "livekit.plugins.ai_coustics", "room": "room-4-8bT22k4ae8z8", "pid": 4025, "job_id": "AJ_i4dGvTADdzdC", "timestamp": "2026-07-14T12:39:22.269407+00:00"}
+{"message": "Websocket connected", "level": "INFO", "name": "websocket", "room": "room-3-gGfCLTYJGxRL", "pid": 4023, "job_id": "AJ_5PmLUhVGyZP5", "timestamp": "2026-07-14T12:39:24.492960+00:00"}
+{"message": "Websocket connected", "level": "INFO", "name": "websocket", "room": "room-4-8bT22k4ae8z8", "pid": 4025, "job_id": "AJ_i4dGvTADdzdC", "timestamp": "2026-07-14T12:39:24.845431+00:00"}
+{"message": "Websocket connected", "level": "INFO", "name": "websocket", "room": "room-4-8bT22k4ae8z8", "pid": 4025, "job_id": "AJ_i4dGvTADdzdC", "timestamp": "2026-07-14T12:39:27.164559+00:00"}
+{"message": "Websocket connected", "level": "INFO", "name": "websocket", "room": "room-0-fBCXCsJZbGHf", "pid": 4009, "job_id": "AJ_npGxBv9BkZf2", "timestamp": "2026-07-14T12:39:30.063909+00:00"}
+{"message": "Websocket connected", "level": "INFO", "name": "websocket", "room": "room-0-fBCXCsJZbGHf", "pid": 4009, "job_id": "AJ_npGxBv9BkZf2", "timestamp": "2026-07-14T12:39:32.371631+00:00"}
+{"message": "Websocket connected", "level": "INFO", "name": "websocket", "room": "room-1-B2ArNhoinDPe", "pid": 4019, "job_id": "AJ_xXsLi9eb6Yp6", "timestamp": "2026-07-14T12:39:34.841372+00:00"}
+{"message": "_SegmentSynchronizerImpl.on_playback_started called after start_fut is set", "level": "WARNING", "name": "livekit.agents", "impl_id": "SSI_2b7526c9f80c", "room": "room-2-c5HorVLwhzrX", "pid": 4021, "job_id": "AJ_iq4RyiiAqyUL", "timestamp": "2026-07-14T12:39:36.241188+00:00"}
+{"message": "Websocket connected", "level": "INFO", "name": "websocket", "room": "room-3-gGfCLTYJGxRL", "pid": 4023, "job_id": "AJ_5PmLUhVGyZP5", "timestamp": "2026-07-14T12:39:40.359452+00:00"}
+{"message": "Websocket connected", "level": "INFO", "name": "websocket", "room": "room-4-8bT22k4ae8z8", "pid": 4025, "job_id": "AJ_i4dGvTADdzdC", "timestamp": "2026-07-14T12:39:43.048030+00:00"}
+{"message": "Websocket connected", "level": "INFO", "name": "websocket", "room": "room-4-8bT22k4ae8z8", "pid": 4025, "job_id": "AJ_i4dGvTADdzdC", "timestamp": "2026-07-14T12:39:45.723322+00:00"}
+{"message": "Websocket connected", "level": "INFO", "name": "websocket", "room": "room-0-fBCXCsJZbGHf", "pid": 4009, "job_id": "AJ_npGxBv9BkZf2", "timestamp": "2026-07-14T12:39:46.796337+00:00"}
+{"message": "Websocket connected", "level": "INFO", "name": "websocket", "room": "room-3-gGfCLTYJGxRL", "pid": 4023, "job_id": "AJ_5PmLUhVGyZP5", "timestamp": "2026-07-14T12:39:47.088887+00:00"}
+{"message": "Websocket connected", "level": "INFO", "name": "websocket", "room": "room-2-c5HorVLwhzrX", "pid": 4021, "job_id": "AJ_iq4RyiiAqyUL", "timestamp": "2026-07-14T12:39:49.016979+00:00"}
+{"message": "Websocket connected", "level": "INFO", "name": "websocket", "room": "room-3-gGfCLTYJGxRL", "pid": 4023, "job_id": "AJ_5PmLUhVGyZP5", "timestamp": "2026-07-14T12:39:49.059489+00:00"}
+{"message": "Websocket connected", "level": "INFO", "name": "websocket", "room": "room-0-fBCXCsJZbGHf", "pid": 4009, "job_id": "AJ_npGxBv9BkZf2", "timestamp": "2026-07-14T12:39:49.110363+00:00"}
+{"message": "Websocket connected", "level": "INFO", "name": "websocket", "room": "room-4-8bT22k4ae8z8", "pid": 4025, "job_id": "AJ_i4dGvTADdzdC", "timestamp": "2026-07-14T12:39:50.594234+00:00"}
+{"message": "Websocket connected", "level": "INFO", "name": "websocket", "room": "room-1-B2ArNhoinDPe", "pid": 4019, "job_id": "AJ_xXsLi9eb6Yp6", "timestamp": "2026-07-14T12:39:52.662492+00:00"}
+{"message": "Websocket connected", "level": "INFO", "name": "websocket", "room": "room-4-8bT22k4ae8z8", "pid": 4025, "job_id": "AJ_i4dGvTADdzdC", "timestamp": "2026-07-14T12:40:03.613802+00:00"}
+{"message": "Websocket connected", "level": "INFO", "name": "websocket", "room": "room-3-gGfCLTYJGxRL", "pid": 4023, "job_id": "AJ_5PmLUhVGyZP5", "timestamp": "2026-07-14T12:40:04.100012+00:00"}
+{"message": "Websocket connected", "level": "INFO", "name": "websocket", "room": "room-0-fBCXCsJZbGHf", "pid": 4009, "job_id": "AJ_npGxBv9BkZf2", "timestamp": "2026-07-14T12:40:04.917404+00:00"}
+{"message": "Websocket connected", "level": "INFO", "name": "websocket", "room": "room-4-8bT22k4ae8z8", "pid": 4025, "job_id": "AJ_i4dGvTADdzdC", "timestamp": "2026-07-14T12:40:06.006392+00:00"}
+{"message": "Websocket connected", "level": "INFO", "name": "websocket", "room": "room-0-fBCXCsJZbGHf", "pid": 4009, "job_id": "AJ_npGxBv9BkZf2", "timestamp": "2026-07-14T12:40:07.282598+00:00"}
+{"message": "Websocket connected", "level": "INFO", "name": "websocket", "room": "room-2-c5HorVLwhzrX", "pid": 4021, "job_id": "AJ_iq4RyiiAqyUL", "timestamp": "2026-07-14T12:40:07.981684+00:00"}
+{"message": "Websocket connected", "level": "INFO", "name": "websocket", "room": "room-2-c5HorVLwhzrX", "pid": 4021, "job_id": "AJ_iq4RyiiAqyUL", "timestamp": "2026-07-14T12:40:11.189951+00:00"}
+{"message": "Websocket connected", "level": "INFO", "name": "websocket", "room": "room-1-B2ArNhoinDPe", "pid": 4019, "job_id": "AJ_xXsLi9eb6Yp6", "timestamp": "2026-07-14T12:40:13.472272+00:00"}
+{"message": "Websocket connected", "level": "INFO", "name": "websocket", "room": "room-4-8bT22k4ae8z8", "pid": 4025, "job_id": "AJ_i4dGvTADdzdC", "timestamp": "2026-07-14T12:40:20.455890+00:00"}
+{"message": "Websocket connected", "level": "INFO", "name": "websocket", "room": "room-0-fBCXCsJZbGHf", "pid": 4009, "job_id": "AJ_npGxBv9BkZf2", "timestamp": "2026-07-14T12:40:21.705847+00:00"}
+{"message": "Websocket connected", "level": "INFO", "name": "websocket", "room": "room-3-gGfCLTYJGxRL", "pid": 4023, "job_id": "AJ_5PmLUhVGyZP5", "timestamp": "2026-07-14T12:40:23.051967+00:00"}
+{"message": "Websocket connected", "level": "INFO", "name": "websocket", "room": "room-0-fBCXCsJZbGHf", "pid": 4009, "job_id": "AJ_npGxBv9BkZf2", "timestamp": "2026-07-14T12:40:24.032341+00:00"}
+{"message": "Websocket connected", "level": "INFO", "name": "websocket", "room": "room-2-c5HorVLwhzrX", "pid": 4021, "job_id": "AJ_iq4RyiiAqyUL", "timestamp": "2026-07-14T12:40:26.912781+00:00"}
+{"message": "Websocket connected", "level": "INFO", "name": "websocket", "room": "room-2-c5HorVLwhzrX", "pid": 4021, "job_id": "AJ_iq4RyiiAqyUL", "timestamp": "2026-07-14T12:40:29.202860+00:00"}
+{"message": "Websocket connected", "level": "INFO", "name": "websocket", "room": "room-1-B2ArNhoinDPe", "pid": 4019, "job_id": "AJ_xXsLi9eb6Yp6", "timestamp": "2026-07-14T12:40:32.598794+00:00"}
+{"message": "Websocket connected", "level": "INFO", "name": "websocket", "room": "room-0-fBCXCsJZbGHf", "pid": 4009, "job_id": "AJ_npGxBv9BkZf2", "timestamp": "2026-07-14T12:40:38.114156+00:00"}
+{"message": "Websocket connected", "level": "INFO", "name": "websocket", "room": "room-4-8bT22k4ae8z8", "pid": 4025, "job_id": "AJ_i4dGvTADdzdC", "timestamp": "2026-07-14T12:40:38.696553+00:00"}
+{"message": "Websocket connected", "level": "INFO", "name": "websocket", "room": "room-0-fBCXCsJZbGHf", "pid": 4009, "job_id": "AJ_npGxBv9BkZf2", "timestamp": "2026-07-14T12:40:40.421811+00:00"}
+{"message": "Websocket connected", "level": "INFO", "name": "websocket", "room": "room-4-8bT22k4ae8z8", "pid": 4025, "job_id": "AJ_i4dGvTADdzdC", "timestamp": "2026-07-14T12:40:41.136720+00:00"}
+{"message": "Websocket connected", "level": "INFO", "name": "websocket", "room": "room-2-c5HorVLwhzrX", "pid": 4021, "job_id": "AJ_iq4RyiiAqyUL", "timestamp": "2026-07-14T12:40:44.759471+00:00"}
+{"message": "_SegmentSynchronizerImpl.on_playback_started called after start_fut is set", "level": "WARNING", "name": "livekit.agents", "impl_id": "SSI_58f463308a88", "room": "room-3-gGfCLTYJGxRL", "pid": 4023, "job_id": "AJ_5PmLUhVGyZP5", "timestamp": "2026-07-14T12:40:46.203237+00:00"}
+{"message": "Websocket connected", "level": "INFO", "name": "websocket", "room": "room-2-c5HorVLwhzrX", "pid": 4021, "job_id": "AJ_iq4RyiiAqyUL", "timestamp": "2026-07-14T12:40:50.446485+00:00"}
+{"message": "Websocket connected", "level": "INFO", "name": "websocket", "room": "room-1-B2ArNhoinDPe", "pid": 4019, "job_id": "AJ_xXsLi9eb6Yp6", "timestamp": "2026-07-14T12:40:52.136669+00:00"}
+{"message": "_SegmentSynchronizerImpl.on_playback_started called after start_fut is set", "level": "WARNING", "name": "livekit.agents", "impl_id": "SSI_8f2a052a3421", "room": "room-4-8bT22k4ae8z8", "pid": 4025, "job_id": "AJ_i4dGvTADdzdC", "timestamp": "2026-07-14T12:40:55.426670+00:00"}
+{"message": "Websocket connected", "level": "INFO", "name": "websocket", "room": "room-0-fBCXCsJZbGHf", "pid": 4009, "job_id": "AJ_npGxBv9BkZf2", "timestamp": "2026-07-14T12:40:56.054232+00:00"}
+{"message": "closing agent session due to participant disconnect (disable via `RoomInputOptions.close_on_disconnect=False`)", "level": "INFO", "name": "livekit.agents", "room": "room-4-8bT22k4ae8z8", "participant": "echo-participant", "reason": "CLIENT_INITIATED", "pid": 4025, "job_id": "AJ_i4dGvTADdzdC", "timestamp": "2026-07-14T12:40:56.428011+00:00"}
+{"message": "closing agent session due to participant disconnect (disable via `RoomInputOptions.close_on_disconnect=False`)", "level": "INFO", "name": "livekit.agents", "room": "room-0-fBCXCsJZbGHf", "participant": "echo-participant", "reason": "CLIENT_INITIATED", "pid": 4009, "job_id": "AJ_npGxBv9BkZf2", "timestamp": "2026-07-14T12:40:56.428905+00:00"}
+{"message": "closing agent session due to participant disconnect (disable via `RoomInputOptions.close_on_disconnect=False`)", "level": "INFO", "name": "livekit.agents", "room": "room-2-c5HorVLwhzrX", "participant": "echo-participant", "reason": "CLIENT_INITIATED", "pid": 4021, "job_id": "AJ_iq4RyiiAqyUL", "timestamp": "2026-07-14T12:40:56.426576+00:00"}
+{"message": "closing agent session due to participant disconnect (disable via `RoomInputOptions.close_on_disconnect=False`)", "level": "INFO", "name": "livekit.agents", "room": "room-3-gGfCLTYJGxRL", "participant": "echo-participant", "reason": "CLIENT_INITIATED", "pid": 4023, "job_id": "AJ_5PmLUhVGyZP5", "timestamp": "2026-07-14T12:40:56.426714+00:00"}
+{"message": "closing agent session due to participant disconnect (disable via `RoomInputOptions.close_on_disconnect=False`)", "level": "INFO", "name": "livekit.agents", "room": "room-1-B2ArNhoinDPe", "participant": "echo-participant", "reason": "CLIENT_INITIATED", "pid": 4019, "job_id": "AJ_xXsLi9eb6Yp6", "timestamp": "2026-07-14T12:40:56.429829+00:00"}
+{"message": "process exiting", "level": "INFO", "name": "livekit.agents", "reason": "parent process shutdown", "pid": 4021, "job_id": "AJ_iq4RyiiAqyUL", "room": "room-2-c5HorVLwhzrX", "timestamp": "2026-07-14T12:41:16.323308+00:00"}
+{"message": "livekit::rtc_engine::rtc_session:646:livekit::rtc_engine::rtc_session - publisher data channel '_reliable' closed unexpectedly", "level": "ERROR", "name": "livekit", "room": "room-1-B2ArNhoinDPe", "pid": 4019, "job_id": "AJ_xXsLi9eb6Yp6", "timestamp": "2026-07-14T12:41:16.319673+00:00"}
+{"message": "livekit::rtc_engine::rtc_session:646:livekit::rtc_engine::rtc_session - publisher data channel '_lossy' closed unexpectedly", "level": "ERROR", "name": "livekit", "room": "room-1-B2ArNhoinDPe", "pid": 4019, "job_id": "AJ_xXsLi9eb6Yp6", "timestamp": "2026-07-14T12:41:16.321306+00:00"}
+{"message": "process exiting", "level": "INFO", "name": "livekit.agents", "reason": "parent process shutdown", "pid": 4025, "job_id": "AJ_i4dGvTADdzdC", "room": "room-4-8bT22k4ae8z8", "timestamp": "2026-07-14T12:41:16.326614+00:00"}
+{"message": "livekit::rtc_engine::rtc_session:646:livekit::rtc_engine::rtc_session - publisher data channel '_data_track' closed unexpectedly", "level": "ERROR", "name": "livekit", "room": "room-1-B2ArNhoinDPe", "pid": 4019, "job_id": "AJ_xXsLi9eb6Yp6", "timestamp": "2026-07-14T12:41:16.324412+00:00"}
+{"message": "process exiting", "level": "INFO", "name": "livekit.agents", "reason": "parent process shutdown", "pid": 4023, "job_id": "AJ_5PmLUhVGyZP5", "room": "room-3-gGfCLTYJGxRL", "timestamp": "2026-07-14T12:41:16.327226+00:00"}
+{"message": "process exiting", "level": "INFO", "name": "livekit.agents", "reason": "parent process shutdown", "pid": 4009, "job_id": "AJ_npGxBv9BkZf2", "room": "room-0-fBCXCsJZbGHf", "timestamp": "2026-07-14T12:41:16.327869+00:00"}
+{"message": "livekit_api::signal_client:608:livekit_api::signal_client - dropping pass-through signal — no stream available", "level": "WARNING", "name": "livekit", "pid": 4021, "job_id": "AJ_iq4RyiiAqyUL", "room": "room-2-c5HorVLwhzrX", "timestamp": "2026-07-14T12:41:16.329248+00:00"}
+{"message": "livekit_ffi::server:260:livekit_ffi::server - Attempted to drop unknown FFI handle: 16", "level": "WARNING", "name": "livekit", "pid": 4021, "job_id": "AJ_iq4RyiiAqyUL", "room": "room-2-c5HorVLwhzrX", "timestamp": "2026-07-14T12:41:16.331734+00:00"}
+{"message": "livekit_api::signal_client:608:livekit_api::signal_client - dropping pass-through signal — no stream available", "level": "WARNING", "name": "livekit", "pid": 4025, "job_id": "AJ_i4dGvTADdzdC", "room": "room-4-8bT22k4ae8z8", "timestamp": "2026-07-14T12:41:16.331785+00:00"}
+{"message": "livekit_api::signal_client:608:livekit_api::signal_client - dropping pass-through signal — no stream available", "level": "WARNING", "name": "livekit", "pid": 4023, "job_id": "AJ_5PmLUhVGyZP5", "room": "room-3-gGfCLTYJGxRL", "timestamp": "2026-07-14T12:41:16.332048+00:00"}
+{"message": "livekit::rtc_engine::rtc_session:646:livekit::rtc_engine::rtc_session - publisher data channel '_reliable' closed unexpectedly", "level": "ERROR", "name": "livekit", "pid": 4025, "job_id": "AJ_i4dGvTADdzdC", "room": "room-4-8bT22k4ae8z8", "timestamp": "2026-07-14T12:41:16.332680+00:00"}
+{"message": "livekit_api::signal_client:608:livekit_api::signal_client - dropping pass-through signal — no stream available", "level": "WARNING", "name": "livekit", "pid": 4009, "job_id": "AJ_npGxBv9BkZf2", "room": "room-0-fBCXCsJZbGHf", "timestamp": "2026-07-14T12:41:16.332472+00:00"}
+{"message": "process exiting", "level": "INFO", "name": "livekit.agents", "reason": "parent process shutdown", "pid": 4019, "job_id": "AJ_xXsLi9eb6Yp6", "room": "room-1-B2ArNhoinDPe", "timestamp": "2026-07-14T12:41:16.334661+00:00"}
+{"message": "livekit_ffi::server:260:livekit_ffi::server - Attempted to drop unknown FFI handle: 16", "level": "WARNING", "name": "livekit", "pid": 4023, "job_id": "AJ_5PmLUhVGyZP5", "room": "room-3-gGfCLTYJGxRL", "timestamp": "2026-07-14T12:41:16.334689+00:00"}
+{"message": "livekit_ffi::server:260:livekit_ffi::server - Attempted to drop unknown FFI handle: 14", "level": "WARNING", "name": "livekit", "pid": 4025, "job_id": "AJ_i4dGvTADdzdC", "room": "room-4-8bT22k4ae8z8", "timestamp": "2026-07-14T12:41:16.335483+00:00"}
+{"message": "livekit_ffi::server:260:livekit_ffi::server - Attempted to drop unknown FFI handle: 18", "level": "WARNING", "name": "livekit", "pid": 4009, "job_id": "AJ_npGxBv9BkZf2", "room": "room-0-fBCXCsJZbGHf", "timestamp": "2026-07-14T12:41:16.336096+00:00"}
+{"message": "livekit_api::signal_client:608:livekit_api::signal_client - dropping pass-through signal — no stream available", "level": "WARNING", "name": "livekit", "room": "room-1-B2ArNhoinDPe", "pid": 4019, "job_id": "AJ_xXsLi9eb6Yp6", "timestamp": "2026-07-14T12:41:16.339561+00:00"}
+{"message": "livekit_ffi::server:260:livekit_ffi::server - Attempted to drop unknown FFI handle: 14", "level": "WARNING", "name": "livekit", "pid": 4019, "job_id": "AJ_xXsLi9eb6Yp6", "room": "room-1-B2ArNhoinDPe", "timestamp": "2026-07-14T12:41:16.343628+00:00"}
+{"message": "draining worker", "level": "INFO", "name": "livekit.agents", "id": "AW_S6nEKUqJX2sv", "timeout": 3600, "timestamp": "2026-07-14T12:43:19.242917+00:00"}
+{"message": "shutting down worker", "level": "INFO", "name": "livekit.agents", "id": "AW_S6nEKUqJX2sv", "timestamp": "2026-07-14T12:43:19.243768+00:00"}
+{"message": "starting worker", "level": "INFO", "name": "livekit.agents", "version": "1.6.5", "rtc-version": "1.1.13", "timestamp": "2026-07-14T12:43:21.753389+00:00"}
+{"message": "plugin registered", "level": "INFO", "name": "livekit.agents", "plugin": "livekit.plugins.ai_coustics", "version": "0.3.0", "timestamp": "2026-07-14T12:43:21.753523+00:00"}
+{"message": "plugin registered", "level": "INFO", "name": "livekit.agents", "plugin": "livekit.plugins.openai", "version": "1.6.5", "timestamp": "2026-07-14T12:43:21.753592+00:00"}
+{"message": "preloading plugins", "level": "INFO", "name": "livekit.agents", "packages": ["livekit.plugins.ai_coustics", "livekit.plugins.openai", "av", "livekit.agents.inference._warmup"], "timestamp": "2026-07-14T12:43:21.753640+00:00"}
+{"message": "HTTP server listening on :8081", "level": "INFO", "name": "livekit.agents", "timestamp": "2026-07-14T12:43:21.756530+00:00"}
+{"message": "initializing process", "level": "INFO", "name": "livekit.agents", "pid": 7173, "timestamp": "2026-07-14T12:43:23.371694+00:00"}
+{"message": "initializing process", "level": "INFO", "name": "livekit.agents", "pid": 7175, "timestamp": "2026-07-14T12:43:23.375529+00:00"}
+{"message": "initializing process", "level": "INFO", "name": "livekit.agents", "pid": 7177, "timestamp": "2026-07-14T12:43:23.378289+00:00"}
+{"message": "initializing process", "level": "INFO", "name": "livekit.agents", "pid": 7179, "timestamp": "2026-07-14T12:43:23.381237+00:00"}
+{"message": "process initialized", "level": "INFO", "name": "livekit.agents", "pid": 7173, "elapsed_time": 0.09, "timestamp": "2026-07-14T12:43:23.458475+00:00"}
+{"message": "process initialized", "level": "INFO", "name": "livekit.agents", "pid": 7175, "elapsed_time": 0.09, "timestamp": "2026-07-14T12:43:23.464223+00:00"}
+{"message": "process initialized", "level": "INFO", "name": "livekit.agents", "pid": 7177, "elapsed_time": 0.09, "timestamp": "2026-07-14T12:43:23.467823+00:00"}
+{"message": "process initialized", "level": "INFO", "name": "livekit.agents", "pid": 7179, "elapsed_time": 0.09, "timestamp": "2026-07-14T12:43:23.470620+00:00"}
+{"message": "initializing process", "level": "INFO", "name": "livekit.agents", "pid": 7188, "timestamp": "2026-07-14T12:43:23.474068+00:00"}
+{"message": "initializing process", "level": "INFO", "name": "livekit.agents", "pid": 7191, "timestamp": "2026-07-14T12:43:23.481354+00:00"}
+{"message": "initializing process", "level": "INFO", "name": "livekit.agents", "pid": 7193, "timestamp": "2026-07-14T12:43:23.488317+00:00"}
+{"message": "initializing process", "level": "INFO", "name": "livekit.agents", "pid": 7195, "timestamp": "2026-07-14T12:43:23.493217+00:00"}
+{"message": "process initialized", "level": "INFO", "name": "livekit.agents", "pid": 7188, "elapsed_time": 0.09, "timestamp": "2026-07-14T12:43:23.562303+00:00"}
+{"message": "process initialized", "level": "INFO", "name": "livekit.agents", "pid": 7191, "elapsed_time": 0.09, "timestamp": "2026-07-14T12:43:23.570575+00:00"}
+{"message": "process initialized", "level": "INFO", "name": "livekit.agents", "pid": 7193, "elapsed_time": 0.09, "timestamp": "2026-07-14T12:43:23.574500+00:00"}
+{"message": "initializing process", "level": "INFO", "name": "livekit.agents", "pid": 7202, "timestamp": "2026-07-14T12:43:23.578109+00:00"}
+{"message": "process initialized", "level": "INFO", "name": "livekit.agents", "pid": 7195, "elapsed_time": 0.09, "timestamp": "2026-07-14T12:43:23.581462+00:00"}
+{"message": "initializing process", "level": "INFO", "name": "livekit.agents", "pid": 7207, "timestamp": "2026-07-14T12:43:23.585433+00:00"}
+{"message": "initializing process", "level": "INFO", "name": "livekit.agents", "pid": 7209, "timestamp": "2026-07-14T12:43:23.593281+00:00"}
+{"message": "process initialized", "level": "INFO", "name": "livekit.agents", "pid": 7202, "elapsed_time": 0.09, "timestamp": "2026-07-14T12:43:23.665389+00:00"}
+{"message": "process initialized", "level": "INFO", "name": "livekit.agents", "pid": 7207, "elapsed_time": 0.09, "timestamp": "2026-07-14T12:43:23.674515+00:00"}
+{"message": "process initialized", "level": "INFO", "name": "livekit.agents", "pid": 7209, "elapsed_time": 0.11, "timestamp": "2026-07-14T12:43:23.708328+00:00"}
+{"message": "initializing process", "level": "INFO", "name": "livekit.agents", "pid": 7217, "timestamp": "2026-07-14T12:43:23.717104+00:00"}
+{"message": "initializing process", "level": "INFO", "name": "livekit.agents", "pid": 7219, "timestamp": "2026-07-14T12:43:23.726272+00:00"}
+{"message": "initializing process", "level": "INFO", "name": "livekit.agents", "pid": 7221, "timestamp": "2026-07-14T12:43:23.732924+00:00"}
+{"message": "initializing process", "level": "INFO", "name": "livekit.agents", "pid": 7223, "timestamp": "2026-07-14T12:43:23.738405+00:00"}
+{"message": "process initialized", "level": "INFO", "name": "livekit.agents", "pid": 7217, "elapsed_time": 0.09, "timestamp": "2026-07-14T12:43:23.803130+00:00"}
+{"message": "process initialized", "level": "INFO", "name": "livekit.agents", "pid": 7219, "elapsed_time": 0.09, "timestamp": "2026-07-14T12:43:23.812489+00:00"}
+{"message": "initializing process", "level": "INFO", "name": "livekit.agents", "pid": 7228, "timestamp": "2026-07-14T12:43:23.817191+00:00"}
+{"message": "process initialized", "level": "INFO", "name": "livekit.agents", "pid": 7221, "elapsed_time": 0.09, "timestamp": "2026-07-14T12:43:23.821350+00:00"}
+{"message": "process initialized", "level": "INFO", "name": "livekit.agents", "pid": 7223, "elapsed_time": 0.09, "timestamp": "2026-07-14T12:43:23.826289+00:00"}
+{"message": "process initialized", "level": "INFO", "name": "livekit.agents", "pid": 7228, "elapsed_time": 0.09, "timestamp": "2026-07-14T12:43:23.906413+00:00"}
+{"message": "registered worker", "level": "INFO", "name": "livekit.agents", "agent_name": "my-agent", "deployment": "", "id": "AW_6zXEgxseKt9p", "url": "ws://115.159.81.115:7880", "region": "", "protocol": 17, "timestamp": "2026-07-14T12:43:23.993213+00:00"}
+{"message": "received job request", "level": "INFO", "name": "livekit.agents", "job_id": "AJ_r6sn5mSM37sj", "dispatch_id": "AD_gzDvyt9RExv4", "room": "room-0-RkMQgjacPfrn", "room_id": "RM_F6eJAxqUAowk", "agent_name": "my-agent", "resuming": false, "enable_recording": false, "timestamp": "2026-07-14T12:43:36.760084+00:00"}
+{"message": "preemptive_generation is deprecated and will be removed in v2.0. Use turn_handling=TurnHandlingOptions(...) instead", "level": "WARNING", "name": "livekit.agents", "room": "room-0-RkMQgjacPfrn", "pid": 7173, "job_id": "AJ_r6sn5mSM37sj", "timestamp": "2026-07-14T12:43:36.787518+00:00"}
+{"message": "AI_COUSTICS_API_KEY is not set; enhanced noise cancellation is disabled", "level": "INFO", "name": "agent", "room": "room-0-RkMQgjacPfrn", "pid": 7173, "job_id": "AJ_r6sn5mSM37sj", "timestamp": "2026-07-14T12:43:36.829725+00:00"}
+{"message": "initializing process", "level": "INFO", "name": "livekit.agents", "pid": 7270, "timestamp": "2026-07-14T12:43:36.847214+00:00"}
+{"message": "process initialized", "level": "INFO", "name": "livekit.agents", "pid": 7270, "elapsed_time": 0.09, "timestamp": "2026-07-14T12:43:36.933871+00:00"}
+Nvidia Decoder is supported.
+{"message": "Websocket connected", "level": "INFO", "name": "websocket", "room": "room-0-RkMQgjacPfrn", "pid": 7173, "job_id": "AJ_r6sn5mSM37sj", "timestamp": "2026-07-14T12:43:39.531215+00:00"}
+{"message": "Websocket connected", "level": "INFO", "name": "websocket", "room": "room-0-RkMQgjacPfrn", "pid": 7173, "job_id": "AJ_r6sn5mSM37sj", "timestamp": "2026-07-14T12:43:51.429700+00:00"}
+{"message": "Websocket connected", "level": "INFO", "name": "websocket", "room": "room-0-RkMQgjacPfrn", "pid": 7173, "job_id": "AJ_r6sn5mSM37sj", "timestamp": "2026-07-14T12:43:53.455283+00:00"}
+{"message": "closing agent session due to participant disconnect (disable via `RoomInputOptions.close_on_disconnect=False`)", "level": "INFO", "name": "livekit.agents", "room": "room-0-RkMQgjacPfrn", "participant": "echo-participant", "reason": "CLIENT_INITIATED", "pid": 7173, "job_id": "AJ_r6sn5mSM37sj", "timestamp": "2026-07-14T12:44:00.441322+00:00"}
+{"message": "process exiting", "level": "INFO", "name": "livekit.agents", "reason": "parent process shutdown", "pid": 7173, "job_id": "AJ_r6sn5mSM37sj", "room": "room-0-RkMQgjacPfrn", "timestamp": "2026-07-14T12:44:20.333922+00:00"}
+{"message": "livekit_ffi::server:260:livekit_ffi::server - Attempted to drop unknown FFI handle: 16", "level": "WARNING", "name": "livekit", "pid": 7173, "job_id": "AJ_r6sn5mSM37sj", "room": "room-0-RkMQgjacPfrn", "timestamp": "2026-07-14T12:44:20.341233+00:00"}
+{"message": "starting worker", "level": "INFO", "name": "livekit.agents", "version": "1.6.5", "rtc-version": "1.1.13", "timestamp": "2026-07-15T01:51:30.585793+00:00"}
+{"message": "plugin registered", "level": "INFO", "name": "livekit.agents", "plugin": "livekit.plugins.ai_coustics", "version": "0.3.0", "timestamp": "2026-07-15T01:51:30.585919+00:00"}
+{"message": "plugin registered", "level": "INFO", "name": "livekit.agents", "plugin": "livekit.plugins.openai", "version": "1.6.5", "timestamp": "2026-07-15T01:51:30.585983+00:00"}
+{"message": "preloading plugins", "level": "INFO", "name": "livekit.agents", "packages": ["livekit.plugins.ai_coustics", "livekit.plugins.openai", "av", "livekit.agents.inference._warmup"], "timestamp": "2026-07-15T01:51:30.586027+00:00"}
+{"message": "HTTP server listening on :8081", "level": "INFO", "name": "livekit.agents", "timestamp": "2026-07-15T01:51:30.588886+00:00"}
+{"message": "initializing process", "level": "INFO", "name": "livekit.agents", "pid": 7727, "timestamp": "2026-07-15T01:51:32.079846+00:00"}
+{"message": "initializing process", "level": "INFO", "name": "livekit.agents", "pid": 7729, "timestamp": "2026-07-15T01:51:32.085351+00:00"}
+{"message": "initializing process", "level": "INFO", "name": "livekit.agents", "pid": 7731, "timestamp": "2026-07-15T01:51:32.088178+00:00"}
+{"message": "initializing process", "level": "INFO", "name": "livekit.agents", "pid": 7733, "timestamp": "2026-07-15T01:51:32.091162+00:00"}
+{"message": "process initialized", "level": "INFO", "name": "livekit.agents", "pid": 7727, "elapsed_time": 0.09, "timestamp": "2026-07-15T01:51:32.168946+00:00"}
+{"message": "process initialized", "level": "INFO", "name": "livekit.agents", "pid": 7729, "elapsed_time": 0.09, "timestamp": "2026-07-15T01:51:32.175777+00:00"}
+{"message": "process initialized", "level": "INFO", "name": "livekit.agents", "pid": 7731, "elapsed_time": 0.09, "timestamp": "2026-07-15T01:51:32.178766+00:00"}
+{"message": "process initialized", "level": "INFO", "name": "livekit.agents", "pid": 7733, "elapsed_time": 0.09, "timestamp": "2026-07-15T01:51:32.180429+00:00"}
+{"message": "initializing process", "level": "INFO", "name": "livekit.agents", "pid": 7742, "timestamp": "2026-07-15T01:51:32.186031+00:00"}
+{"message": "initializing process", "level": "INFO", "name": "livekit.agents", "pid": 7745, "timestamp": "2026-07-15T01:51:32.192135+00:00"}
+{"message": "initializing process", "level": "INFO", "name": "livekit.agents", "pid": 7747, "timestamp": "2026-07-15T01:51:32.198910+00:00"}
+{"message": "initializing process", "level": "INFO", "name": "livekit.agents", "pid": 7749, "timestamp": "2026-07-15T01:51:32.203518+00:00"}
+{"message": "process initialized", "level": "INFO", "name": "livekit.agents", "pid": 7742, "elapsed_time": 0.09, "timestamp": "2026-07-15T01:51:32.273060+00:00"}
+{"message": "process initialized", "level": "INFO", "name": "livekit.agents", "pid": 7745, "elapsed_time": 0.09, "timestamp": "2026-07-15T01:51:32.282614+00:00"}
+{"message": "process initialized", "level": "INFO", "name": "livekit.agents", "pid": 7747, "elapsed_time": 0.09, "timestamp": "2026-07-15T01:51:32.286435+00:00"}
+{"message": "initializing process", "level": "INFO", "name": "livekit.agents", "pid": 7756, "timestamp": "2026-07-15T01:51:32.288661+00:00"}
+{"message": "process initialized", "level": "INFO", "name": "livekit.agents", "pid": 7749, "elapsed_time": 0.09, "timestamp": "2026-07-15T01:51:32.292434+00:00"}
+{"message": "initializing process", "level": "INFO", "name": "livekit.agents", "pid": 7761, "timestamp": "2026-07-15T01:51:32.296626+00:00"}
+{"message": "initializing process", "level": "INFO", "name": "livekit.agents", "pid": 7763, "timestamp": "2026-07-15T01:51:32.303253+00:00"}
+{"message": "initializing process", "level": "INFO", "name": "livekit.agents", "pid": 7765, "timestamp": "2026-07-15T01:51:32.307935+00:00"}
+{"message": "process initialized", "level": "INFO", "name": "livekit.agents", "pid": 7756, "elapsed_time": 0.09, "timestamp": "2026-07-15T01:51:32.379843+00:00"}
+{"message": "process initialized", "level": "INFO", "name": "livekit.agents", "pid": 7761, "elapsed_time": 0.09, "timestamp": "2026-07-15T01:51:32.388671+00:00"}
+{"message": "initializing process", "level": "INFO", "name": "livekit.agents", "pid": 7771, "timestamp": "2026-07-15T01:51:32.395851+00:00"}
+{"message": "process initialized", "level": "INFO", "name": "livekit.agents", "pid": 7763, "elapsed_time": 0.09, "timestamp": "2026-07-15T01:51:32.396343+00:00"}
+{"message": "process initialized", "level": "INFO", "name": "livekit.agents", "pid": 7765, "elapsed_time": 0.09, "timestamp": "2026-07-15T01:51:32.399738+00:00"}
+{"message": "initializing process", "level": "INFO", "name": "livekit.agents", "pid": 7777, "timestamp": "2026-07-15T01:51:32.404787+00:00"}
+{"message": "initializing process", "level": "INFO", "name": "livekit.agents", "pid": 7779, "timestamp": "2026-07-15T01:51:32.410892+00:00"}
+{"message": "initializing process", "level": "INFO", "name": "livekit.agents", "pid": 7781, "timestamp": "2026-07-15T01:51:32.415843+00:00"}
+{"message": "process initialized", "level": "INFO", "name": "livekit.agents", "pid": 7771, "elapsed_time": 0.09, "timestamp": "2026-07-15T01:51:32.483276+00:00"}
+{"message": "process initialized", "level": "INFO", "name": "livekit.agents", "pid": 7777, "elapsed_time": 0.09, "timestamp": "2026-07-15T01:51:32.492958+00:00"}
+{"message": "process initialized", "level": "INFO", "name": "livekit.agents", "pid": 7779, "elapsed_time": 0.09, "timestamp": "2026-07-15T01:51:32.499971+00:00"}
+{"message": "process initialized", "level": "INFO", "name": "livekit.agents", "pid": 7781, "elapsed_time": 0.09, "timestamp": "2026-07-15T01:51:32.503976+00:00"}
+{"message": "registered worker", "level": "INFO", "name": "livekit.agents", "agent_name": "my-agent", "deployment": "", "id": "AW_4xFJgabGaibG", "url": "ws://115.159.81.115:7880", "region": "", "protocol": 17, "timestamp": "2026-07-15T01:51:32.603753+00:00"}
+{"message": "received job request", "level": "INFO", "name": "livekit.agents", "job_id": "AJ_eBSdQXGDSJjQ", "dispatch_id": "AD_gEATjCJ2nvXH", "room": "voice_assistant_room_5673", "room_id": "RM_WKApst5ngcFy", "agent_name": "my-agent", "resuming": false, "enable_recording": false, "timestamp": "2026-07-15T01:52:02.620227+00:00"}
+{"message": "preemptive_generation is deprecated and will be removed in v2.0. Use turn_handling=TurnHandlingOptions(...) instead", "level": "WARNING", "name": "livekit.agents", "room": "voice_assistant_room_5673", "pid": 7727, "job_id": "AJ_eBSdQXGDSJjQ", "timestamp": "2026-07-15T01:52:02.653277+00:00"}
+{"message": "AI_COUSTICS_API_KEY is not set; enhanced noise cancellation is disabled", "level": "INFO", "name": "agent", "room": "voice_assistant_room_5673", "pid": 7727, "job_id": "AJ_eBSdQXGDSJjQ", "timestamp": "2026-07-15T01:52:02.690279+00:00"}
+{"message": "initializing process", "level": "INFO", "name": "livekit.agents", "pid": 7829, "timestamp": "2026-07-15T01:52:02.742406+00:00"}
+{"message": "process initialized", "level": "INFO", "name": "livekit.agents", "pid": 7829, "elapsed_time": 0.09, "timestamp": "2026-07-15T01:52:02.834069+00:00"}
+Nvidia Decoder is supported.
+{"message": "Websocket connected", "level": "INFO", "name": "websocket", "room": "voice_assistant_room_5673", "pid": 7727, "job_id": "AJ_eBSdQXGDSJjQ", "timestamp": "2026-07-15T01:52:05.266245+00:00"}
+{"message": "Websocket connected", "level": "INFO", "name": "websocket", "room": "voice_assistant_room_5673", "pid": 7727, "job_id": "AJ_eBSdQXGDSJjQ", "timestamp": "2026-07-15T01:52:08.940048+00:00"}
+{"message": "Websocket connected", "level": "INFO", "name": "websocket", "room": "voice_assistant_room_5673", "pid": 7727, "job_id": "AJ_eBSdQXGDSJjQ", "timestamp": "2026-07-15T01:52:16.304716+00:00"}
+{"message": "Websocket connected", "level": "INFO", "name": "websocket", "room": "voice_assistant_room_5673", "pid": 7727, "job_id": "AJ_eBSdQXGDSJjQ", "timestamp": "2026-07-15T01:52:29.819864+00:00"}
+{"message": "Websocket connected", "level": "INFO", "name": "websocket", "room": "voice_assistant_room_5673", "pid": 7727, "job_id": "AJ_eBSdQXGDSJjQ", "timestamp": "2026-07-15T01:52:46.315377+00:00"}
+{"message": "Websocket connected", "level": "INFO", "name": "websocket", "room": "voice_assistant_room_5673", "pid": 7727, "job_id": "AJ_eBSdQXGDSJjQ", "timestamp": "2026-07-15T01:52:49.437647+00:00"}
+{"message": "closing agent session due to participant disconnect (disable via `RoomInputOptions.close_on_disconnect=False`)", "level": "INFO", "name": "livekit.agents", "room": "voice_assistant_room_5673", "participant": "voice_assistant_user_6117", "reason": "CLIENT_INITIATED", "pid": 7727, "job_id": "AJ_eBSdQXGDSJjQ", "timestamp": "2026-07-15T01:53:19.828363+00:00"}
+{"message": "process exiting", "level": "INFO", "name": "livekit.agents", "reason": "parent process shutdown", "pid": 7727, "job_id": "AJ_eBSdQXGDSJjQ", "room": "voice_assistant_room_5673", "timestamp": "2026-07-15T01:53:39.349565+00:00"}
+{"message": "livekit_api::signal_client:608:livekit_api::signal_client - dropping pass-through signal — no stream available", "level": "WARNING", "name": "livekit", "room": "voice_assistant_room_5673", "pid": 7727, "job_id": "AJ_eBSdQXGDSJjQ", "timestamp": "2026-07-15T01:53:39.346123+00:00"}
+{"message": "livekit_ffi::server:260:livekit_ffi::server - Attempted to drop unknown FFI handle: 9863", "level": "WARNING", "name": "livekit", "pid": 7727, "job_id": "AJ_eBSdQXGDSJjQ", "room": "voice_assistant_room_5673", "timestamp": "2026-07-15T01:53:39.355649+00:00"}
+{"message": "livekit_ffi::server:260:livekit_ffi::server - Attempted to drop unknown FFI handle: 16", "level": "WARNING", "name": "livekit", "pid": 7727, "job_id": "AJ_eBSdQXGDSJjQ", "room": "voice_assistant_room_5673", "timestamp": "2026-07-15T01:53:39.355966+00:00"}
